@@ -29,6 +29,7 @@ export default function LoginPage() {
       if (error) throw error;
 
       toast.success('Welcome back!');
+      router.refresh();
       router.push('/dashboard');
     } catch (error: any) {
       toast.error(error.message || 'Failed to sign in');

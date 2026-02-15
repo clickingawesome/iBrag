@@ -36,6 +36,7 @@ export default function SignupPage() {
 
       if (data?.user) {
         toast.success('Account created! Redirecting...');
+        router.refresh();
         router.push('/onboarding/profession');
       }
     } catch (error: any) {
