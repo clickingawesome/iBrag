@@ -8,7 +8,7 @@ interface PageProps {
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-  const supabase = await createClient();
+  const supabase = createClient();
 
   const { data: profile } = await supabase
     .from('profiles')
@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 export default async function UserProfilePage({ params }: PageProps) {
-  const supabase = await createClient();
+  const supabase = createClient();
 
   const { data: profile } = await supabase
     .from('profiles')

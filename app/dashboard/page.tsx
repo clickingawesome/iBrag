@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { ExternalLink, Plus, TrendingUp, Trophy, MessageSquare, CheckCircle } from 'lucide-react';
 
 export default async function DashboardPage() {
-  const supabase = await createClient();
+  const supabase = createClient();
 
   const {
     data: { user },
