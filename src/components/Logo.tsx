@@ -1,27 +1,30 @@
 import Link from "next/link";
 
+/** Eight-spoke spark from the approved "original spark" logo direction (placeholder geometry). */
 export function Sparkle({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true" className={className}>
-      <path
-        d="M12 0c.6 5.9 2.6 9.6 12 12-9.4 2.4-11.4 6.1-12 12-.6-5.9-2.6-9.6-12-12C9.4 9.6 11.4 5.9 12 0Z"
-        fill="currentColor"
-      />
+      <g stroke="currentColor" strokeWidth="3.4" strokeLinecap="round">
+        <path d="M12 2.5v19" />
+        <path d="M2.5 12h19" />
+        <path d="M5.3 5.3l13.4 13.4" />
+        <path d="M18.7 5.3L5.3 18.7" />
+      </g>
     </svg>
   );
 }
 
-/** Working wordmark (concept A): serif "iBrag" with a coral sparkle as the dot of the i. */
+/**
+ * Placeholder typographic lockup: Fraunces "iBrag" with the spark set high after the g.
+ * Swap for the vector master of the chosen Spark logo once it exists.
+ */
 export function Wordmark({ className = "", light = false }: { className?: string; light?: boolean }) {
   return (
     <span
-      className={`relative inline-flex items-baseline font-display font-semibold tracking-tight ${light ? "text-cream" : "text-ink"} ${className}`}
+      className={`inline-flex items-start font-display font-semibold tracking-[-0.04em] ${light ? "text-snow" : "text-petrol"} ${className}`}
     >
-      <span className="relative">
-        ı
-        <Sparkle className="absolute left-1/2 -top-[0.08em] h-[0.42em] w-[0.42em] -translate-x-[45%] text-coral" />
-      </span>
-      Brag
+      iBrag
+      <Sparkle className={`ml-[0.12em] -mt-[0.18em] h-[0.5em] w-[0.5em] -rotate-[17deg] ${light ? "text-citron" : "text-spark"}`} />
     </span>
   );
 }
@@ -29,7 +32,7 @@ export function Wordmark({ className = "", light = false }: { className?: string
 export function LogoLink({ light = false }: { light?: boolean }) {
   return (
     <Link href="/" aria-label="iBrag home" className="inline-flex items-center rounded-md">
-      <Wordmark className="text-[1.7rem] leading-none" light={light} />
+      <Wordmark className="text-[1.85rem] leading-none" light={light} />
     </Link>
   );
 }

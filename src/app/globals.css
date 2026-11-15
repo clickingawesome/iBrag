@@ -1,25 +1,28 @@
 @import "tailwindcss";
 
 @theme {
-  --color-cream: #fbf7f1;
-  --color-sand: #efe6d8;
-  --color-sand-deep: #e4d6c1;
-  --color-ink: #1f2a44;
-  --color-ink-soft: #3b4663;
-  --color-muted: #5b6478;
-  --color-coral: #f26b4e;
-  --color-coral-deep: #c2452b;
-  --color-coral-soft: #fde4dc;
-  --color-sage: #7fa58a;
-  --color-sage-deep: #4f7a5d;
-  --color-sage-soft: #e3eee6;
-  --color-line: #e7ddcd;
+  /* Palette 5B "Bright Horizons" */
+  --color-snow: #f6f8f7;
+  --color-ice: #e1eef0;
+  --color-ice-deep: #c9dadd;
+  --color-petrol: #193f52;
+  --color-petrol-soft: #2c5366;
+  --color-muted: #4c6571;
+  --color-teal: #087f83;
+  --color-teal-deep: #06676a;
+  --color-citron: #d8e975;
+  --color-citron-deep: #c6db56;
+  --color-citron-soft: #f1f7cf;
+  --color-spark: #b6d328;
+  --color-line: #d3e1e3;
+  --color-focus: #1c697b;
 
-  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* Typography T11 */
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-serif: "Fraunces Variable", ui-serif, Georgia, serif;
 
-  --shadow-soft: 0 1px 2px rgb(31 42 68 / 0.04), 0 8px 24px -8px rgb(31 42 68 / 0.12);
-  --shadow-lift: 0 2px 4px rgb(31 42 68 / 0.05), 0 24px 48px -16px rgb(31 42 68 / 0.22);
+  --shadow-soft: 0 1px 2px rgb(25 63 82 / 0.04), 0 5px 24px rgb(25 63 82 / 0.07);
+  --shadow-lift: 0 2px 4px rgb(25 63 82 / 0.05), 0 24px 48px -16px rgb(25 63 82 / 0.22);
 }
 
 @layer base {
@@ -28,10 +31,11 @@
     scroll-behavior: smooth;
   }
   body {
-    background: var(--color-cream);
-    color: var(--color-ink);
+    background: var(--color-snow);
+    color: var(--color-petrol);
     font-family: var(--font-sans);
-    font-feature-settings: "ss01", "cv11";
+    font-size: 16px;
+    line-height: 1.6;
   }
   h1,
   h2,
@@ -42,11 +46,11 @@
     letter-spacing: -0.015em;
   }
   ::selection {
-    background: var(--color-coral-soft);
-    color: var(--color-ink);
+    background: var(--color-citron-soft);
+    color: var(--color-petrol);
   }
   :focus-visible {
-    outline: 2px solid var(--color-coral-deep);
+    outline: 3px solid var(--color-focus);
     outline-offset: 3px;
     border-radius: 6px;
   }
@@ -55,7 +59,7 @@
 @layer components {
   .container-page {
     width: 100%;
-    max-width: 76rem;
+    max-width: 1180px;
     margin-inline: auto;
     padding-inline: 1rem;
   }
@@ -66,26 +70,26 @@
   }
   .eyebrow {
     font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.12em;
+    font-weight: 800;
+    letter-spacing: 0.13em;
     text-transform: uppercase;
-    color: var(--color-coral-deep);
+    color: var(--color-teal-deep);
   }
   .prose-ibrag {
     font-size: 1.075rem;
     line-height: 1.75;
-    color: var(--color-ink-soft);
+    color: var(--color-petrol-soft);
   }
   .prose-ibrag h2 {
     font-size: 1.65rem;
     line-height: 1.25;
-    color: var(--color-ink);
+    color: var(--color-petrol);
     margin-top: 2.5rem;
     margin-bottom: 0.75rem;
   }
   .prose-ibrag h3 {
     font-size: 1.25rem;
-    color: var(--color-ink);
+    color: var(--color-petrol);
     margin-top: 1.75rem;
     margin-bottom: 0.5rem;
   }
@@ -106,12 +110,12 @@
     margin-bottom: 0.4rem;
   }
   .prose-ibrag a {
-    color: var(--color-coral-deep);
+    color: var(--color-teal-deep);
     text-decoration: underline;
     text-underline-offset: 3px;
   }
   .prose-ibrag strong {
-    color: var(--color-ink);
+    color: var(--color-petrol);
   }
 }
 

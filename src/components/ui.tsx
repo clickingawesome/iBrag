@@ -1,19 +1,21 @@
 import Link from "next/link";
 import type { ComponentProps, ReactNode } from "react";
 
-type Variant = "primary" | "secondary" | "ghost" | "light" | "coral";
+type Variant = "primary" | "secondary" | "outline" | "ghost" | "light" | "coral";
 
+/** Component library v1: citron primary, teal secondary, petrol outline, teal text action. */
 const variants: Record<Variant, string> = {
-  primary: "bg-ink text-cream hover:bg-ink-soft shadow-soft",
-  coral: "bg-coral text-ink hover:bg-coral-soft",
-  secondary: "bg-white text-ink ring-1 ring-line hover:ring-ink/30 hover:bg-cream",
-  ghost: "text-ink hover:bg-sand",
-  light: "bg-cream text-ink hover:bg-white",
+  primary: "bg-citron text-petrol hover:bg-citron-deep",
+  coral: "bg-citron text-petrol hover:bg-citron-deep",
+  secondary: "bg-white text-petrol ring-[1.5px] ring-inset ring-petrol hover:bg-ice",
+  outline: "bg-white text-petrol ring-[1.5px] ring-inset ring-petrol hover:bg-ice",
+  ghost: "text-teal hover:bg-ice",
+  light: "bg-white text-petrol hover:bg-ice",
 };
 
 export function buttonClass(variant: Variant = "primary", size: "md" | "lg" = "md") {
-  const sizes = size === "lg" ? "px-6 py-3.5 text-base" : "px-5 py-2.5 text-sm";
-  return `inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-colors ${sizes} ${variants[variant]}`;
+  const sizes = size === "lg" ? "min-h-[52px] px-6 text-base" : "min-h-11 px-5 text-sm";
+  return `inline-flex items-center justify-center gap-2 rounded-lg font-extrabold transition-[background-color,transform] active:translate-y-px ${sizes} ${variants[variant]}`;
 }
 
 export function ButtonLink({
@@ -46,11 +48,11 @@ export function Section({
   tone?: "cream" | "sand" | "white" | "ink" | "sage";
 }) {
   const tones = {
-    cream: "bg-cream",
-    sand: "bg-sand",
+    cream: "bg-snow",
+    sand: "bg-ice",
     white: "bg-white",
-    ink: "bg-ink text-cream",
-    sage: "bg-sage-soft",
+    ink: "bg-petrol text-snow",
+    sage: "bg-ice",
   };
   return (
     <section id={id} className={`${tones[tone]} py-16 sm:py-24 ${className}`}>
@@ -87,7 +89,7 @@ export function SectionHeading({
 export function Check({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 20 20" aria-hidden="true" className={`h-5 w-5 shrink-0 ${className}`}>
-      <circle cx="10" cy="10" r="10" className="fill-sage-soft" />
+      <circle cx="10" cy="10" r="10" className="fill-ice" />
       <path d="M6 10.5l2.5 2.5L14 7.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
@@ -108,11 +110,11 @@ export function Breadcrumbs({ items }: { items: { name: string; href?: string }[
         {items.map((item, i) => (
           <li key={item.name} className="flex items-center gap-1.5">
             {item.href ? (
-              <Link href={item.href} className="hover:text-ink hover:underline">
+              <Link href={item.href} className="hover:text-petrol hover:underline">
                 {item.name}
               </Link>
             ) : (
-              <span aria-current="page" className="text-ink">
+              <span aria-current="page" className="text-petrol">
                 {item.name}
               </span>
             )}

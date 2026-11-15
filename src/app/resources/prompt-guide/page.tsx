@@ -88,9 +88,9 @@ export default function PromptGuide() {
             />
           </div>
           <div className="lg:col-span-5">
-            <div className="rounded-[2rem] bg-ink p-7 text-cream">
+            <div className="rounded-2xl bg-petrol p-7 text-snow">
               <p className="font-display text-2xl font-semibold">Get 20 prompts as a printable guide</p>
-              <p className="mt-2 text-sm text-cream/75">
+              <p className="mt-2 text-sm text-snow/75">
                 Plus the weekly networking events list. Members get all 100 prompts, organized by stage of the search.
               </p>
               <div className="mt-5">
@@ -103,12 +103,12 @@ export default function PromptGuide() {
       <Section tone="white">
         <ol className="grid gap-5 md:grid-cols-2">
           {prompts.map((p, i) => (
-            <li key={p.title} className="flex flex-col rounded-3xl bg-cream p-6 ring-1 ring-line">
+            <li key={p.title} className="flex flex-col rounded-2xl bg-snow p-6 ring-1 ring-line">
               <p className="eyebrow">
                 {i + 1}. {p.cat}
               </p>
               <h2 className="mt-2 text-xl font-semibold">{p.title}</h2>
-              <p className="mt-3 rounded-2xl bg-white p-4 font-mono text-[0.85rem] leading-relaxed text-ink-soft ring-1 ring-line">{p.text}</p>
+              <p className="mt-3 rounded-2xl bg-white p-4 font-mono text-[0.85rem] leading-relaxed text-petrol-soft ring-1 ring-line">{p.text}</p>
             </li>
           ))}
         </ol>

@@ -54,7 +54,7 @@ Set in Netlify > Project configuration > Environment variables:
 4. Check `https://YOUR-DOMAIN/robots.txt`, `/sitemap.xml` and `/llms.txt` load, and run a page through Google's Rich Results Test.
 
 ### 5. Before launch
-- Pick the logo (`/brand-options`) and replace the live wordmark if needed.
+- Replace the placeholder Spark lockup (`src/components/Logo.tsx`, `src/app/icon.svg`, `src/lib/og.tsx`) with the vector logo master.
 - Have an attorney review `/privacy` and `/terms` (marked as drafts).
 - Nicole and Nick review articles published under their names.
 - Connect Stripe checkout (pricing buttons currently lead to sign-in and the founding list).

@@ -75,7 +75,7 @@ export default function Pricing() {
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:col-span-8">
             {membership.map((m) => (
-              <div key={m.name} className="rounded-3xl bg-cream p-7 ring-1 ring-line">
+              <div key={m.name} className="rounded-2xl bg-snow p-7 ring-1 ring-line">
                 <h3 className="text-2xl font-semibold">{m.name}</h3>
                 <p className="mt-3">
                   <span className="font-display text-4xl font-semibold">${m.monthly}</span>
@@ -85,7 +85,7 @@ export default function Pricing() {
                 <ul className="mt-5 space-y-2.5 text-sm">
                   {m.points.map((p) => (
                     <li key={p} className="flex gap-2">
-                      <Check className="text-sage-deep" />
+                      <Check className="text-teal" />
                       {p}
                     </li>
                   ))}
@@ -102,16 +102,16 @@ export default function Pricing() {
             <SectionHeading eyebrow="Want a human to do it?" title="Done-for-you services" intro="Add these anytime, with or without a plan." />
           </div>
           <div className="lg:col-span-8">
-            <ul className="divide-y divide-line rounded-3xl bg-white ring-1 ring-line">
+            <ul className="divide-y divide-line rounded-2xl bg-white ring-1 ring-line">
               {services.map((s) => (
                 <li key={s.name} className="flex flex-col justify-between gap-1 p-5 sm:flex-row sm:items-center">
                   <span className="font-medium">{s.name}</span>
-                  <span className="text-sm font-semibold text-coral-deep">{s.price}</span>
+                  <span className="text-sm font-semibold text-teal-deep">{s.price}</span>
                 </li>
               ))}
             </ul>
             <p className="mt-4 text-sm text-muted">
-              Refer a friend and get a free month when they join. <Link href="/referrals" className="font-semibold text-coral-deep underline underline-offset-4">How referrals work</Link>
+              Refer a friend and get a free month when they join. <Link href="/referrals" className="font-semibold text-teal-deep underline underline-offset-4">How referrals work</Link>
             </p>
           </div>
         </div>

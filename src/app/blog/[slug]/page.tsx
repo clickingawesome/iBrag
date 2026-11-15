@@ -72,14 +72,14 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
         ]}
       />
       <article>
-        <header className="bg-cream">
+        <header className="bg-snow">
           <div className="container-page max-w-4xl py-12 sm:py-16">
             <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Blog", href: "/blog" }, { name: p.category }]} />
             <p className="eyebrow">{p.category}</p>
             <h1 className="mt-3 text-4xl font-semibold leading-[1.1] text-balance sm:text-5xl">{p.title}</h1>
             <p className="mt-5 text-lg leading-relaxed text-muted">{p.description}</p>
             <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
-              <Link href={`/about#${p.author === "nicole" ? "nicole-irmo" : "nick-irmo"}`} className="font-semibold text-ink hover:underline">
+              <Link href={`/about#${p.author === "nicole" ? "nicole-irmo" : "nick-irmo"}`} className="font-semibold text-petrol hover:underline">
                 {author.name}
               </Link>
               <span aria-hidden="true">·</span>
@@ -93,7 +93,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
         </header>
 
         <div className="container-page max-w-5xl">
-          <div className="relative -mb-4 aspect-[16/9] overflow-hidden rounded-[2rem] shadow-soft">
+          <div className="relative -mb-4 aspect-[16/9] overflow-hidden rounded-2xl shadow-soft">
             <Image src={p.image} alt={p.imageAlt} fill sizes="(min-width: 1024px) 960px, 100vw" className="object-cover" priority />
           </div>
         </div>
@@ -106,7 +106,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
                 <ul className="mt-3 space-y-2 text-sm text-muted">
                   {toc.map((h) => (
                     <li key={h.id}>
-                      <a href={`#${h.id}`} className="hover:text-ink">
+                      <a href={`#${h.id}`} className="hover:text-petrol">
                         {h.text}
                       </a>
                     </li>
@@ -116,13 +116,13 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
             </div>
           </aside>
           <div className="lg:col-span-9">
-            <div className="mb-10 rounded-3xl bg-sage-soft p-6">
-              <p className="text-sm font-bold uppercase tracking-wider text-sage-deep">The short answer</p>
-              <p className="mt-2 text-lg leading-relaxed text-ink">{p.shortAnswer}</p>
+            <div className="mb-10 rounded-2xl bg-ice p-6">
+              <p className="text-sm font-bold uppercase tracking-wider text-teal">The short answer</p>
+              <p className="mt-2 text-lg leading-relaxed text-petrol">{p.shortAnswer}</p>
             </div>
             <Markdown source={p.body} />
 
-            <div className="mt-12 rounded-3xl bg-white p-6 ring-1 ring-line">
+            <div className="mt-12 rounded-2xl bg-white p-6 ring-1 ring-line">
               <ShareButtons url={url} title={p.title} label="Share this article" />
             </div>
 
@@ -135,10 +135,10 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
               <AuthorBox who={p.author} />
             </div>
 
-            <div className="mt-12 flex flex-col items-start gap-4 rounded-3xl bg-ink p-8 text-cream sm:flex-row sm:items-center sm:justify-between">
+            <div className="mt-12 flex flex-col items-start gap-4 rounded-2xl bg-petrol p-8 text-snow sm:flex-row sm:items-center sm:justify-between">
               <div>
                 <p className="font-display text-2xl font-semibold">Want the hiring manager&apos;s view on your resume?</p>
-                <p className="mt-1 text-cream/75">Score it against a real job description with Rubric Match.</p>
+                <p className="mt-1 text-snow/75">Score it against a real job description with Rubric Match.</p>
               </div>
               <ButtonLink href="/pricing" variant="light">
                 See plans

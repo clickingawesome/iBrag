@@ -14,14 +14,14 @@ export const metadata = pageMeta({
 
 export default function Login() {
   return (
-    <section className="bg-cream py-16 sm:py-24">
+    <section className="bg-snow py-16 sm:py-24">
       <div className="container-page max-w-md">
-        <div className="rounded-[2rem] bg-white p-8 shadow-soft ring-1 ring-line sm:p-10">
+        <div className="rounded-2xl bg-white p-8 shadow-soft ring-1 ring-line sm:p-10">
           <Wordmark className="text-3xl" />
           <h1 className="mt-6 text-3xl font-semibold">Welcome. Let&apos;s get you ready.</h1>
           <p className="mt-2 text-muted">Sign in or create your account in one step. No password to remember.</p>
           <div className="mt-8">
-            <Suspense fallback={<div className="h-14 rounded-full bg-sand" />}>
+            <Suspense fallback={<div className="h-14 rounded-full bg-ice" />}>
               <GoogleSignIn configured={supabaseConfigured} />
             </Suspense>
           </div>

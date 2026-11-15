@@ -35,7 +35,7 @@ export default async function QuizPage({ params }: PageProps<"/quizzes/[slug]">)
           { name: quiz.menuTitle, path: `/quizzes/${quiz.slug}` },
         ])}
       />
-      <section className="bg-cream">
+      <section className="bg-snow">
         <div className="container-page max-w-3xl py-12 sm:py-16">
           <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Quizzes", href: "/quizzes" }, { name: quiz.menuTitle }]} />
           <p className="eyebrow">Free · {quiz.minutes} minutes · No sign-up</p>
@@ -46,7 +46,7 @@ export default async function QuizPage({ params }: PageProps<"/quizzes/[slug]">)
           </div>
           <p className="mt-8 text-sm text-muted">
             Next up:{" "}
-            <Link href={`/quizzes/${other.slug}`} className="font-semibold text-coral-deep underline underline-offset-4">
+            <Link href={`/quizzes/${other.slug}`} className="font-semibold text-teal-deep underline underline-offset-4">
               {other.title}
             </Link>
           </p>

@@ -60,23 +60,23 @@ async function DashboardContent() {
       </div>
 
       <div className="grid gap-6 lg:grid-cols-3">
-        <div className="rounded-3xl bg-ink p-7 text-cream">
-          <p className="text-sm font-semibold uppercase tracking-wider text-coral">Brag Level</p>
+        <div className="rounded-2xl bg-petrol p-7 text-snow">
+          <p className="text-sm font-semibold uppercase tracking-wider text-citron">Brag Level</p>
           <p className="mt-2 font-display text-4xl font-semibold">{level.name}</p>
-          <p className="mt-1 text-sm text-cream/70">{points} points</p>
-          <div className="mt-4 h-2.5 overflow-hidden rounded-full bg-cream/15">
-            <div className="h-full rounded-full bg-coral" style={{ width: `${pct}%` }} />
+          <p className="mt-1 text-sm text-snow/70">{points} points</p>
+          <div className="mt-4 h-2.5 overflow-hidden rounded-full bg-snow/15">
+            <div className="h-full rounded-full bg-citron" style={{ width: `${pct}%` }} />
           </div>
-          <p className="mt-2 text-sm text-cream/70">{nextLevel ? `${nextLevel.at - points} points to ${nextLevel.name}` : "Top level reached"}</p>
+          <p className="mt-2 text-sm text-snow/70">{nextLevel ? `${nextLevel.at - points} points to ${nextLevel.name}` : "Top level reached"}</p>
         </div>
 
-        <div className="rounded-3xl bg-white p-7 ring-1 ring-line lg:col-span-2">
+        <div className="rounded-2xl bg-white p-7 ring-1 ring-line lg:col-span-2">
           <p className="font-semibold">Your next steps</p>
           <ul className="mt-4 divide-y divide-line">
             {checklist.map((c) => (
               <li key={c.label} className="flex items-center justify-between gap-4 py-3">
                 <span className="flex items-center gap-3">
-                  <Check className="text-sage-deep" />
+                  <Check className="text-teal" />
                   {c.soon ? (
                     <span className="text-muted">{c.label}</span>
                   ) : (
@@ -93,12 +93,12 @@ async function DashboardContent() {
       </div>
 
       {!hasPlan ? (
-        <div className="rounded-3xl bg-sage-soft p-7">
+        <div className="rounded-2xl bg-ice p-7">
           <p className="font-display text-2xl font-semibold">Pick your plan</p>
-          <p className="mt-1 text-ink-soft">Checkout opens at launch. Choose a plan now to hold your founding-member spot and bonus.</p>
+          <p className="mt-1 text-petrol-soft">Checkout opens at launch. Choose a plan now to hold your founding-member spot and bonus.</p>
           <div className="mt-5 grid gap-3 md:grid-cols-3">
             {tiers.map((t) => (
-              <div key={t.id} className={`rounded-2xl bg-white p-5 ring-1 ${t.popular ? "ring-ink" : "ring-line"}`}>
+              <div key={t.id} className={`rounded-2xl bg-white p-5 ring-1 ${t.popular ? "ring-petrol" : "ring-line"}`}>
                 <p className="font-semibold">{t.name}</p>
                 <p className="font-display text-3xl font-semibold">${t.price}</p>
                 <p className="mt-1 text-xs text-muted">{t.membership}</p>
@@ -108,7 +108,7 @@ async function DashboardContent() {
         </div>
       ) : null}
 
-      <div id="invite" className="scroll-mt-24 rounded-3xl bg-white p-7 ring-1 ring-line">
+      <div id="invite" className="scroll-mt-24 rounded-2xl bg-white p-7 ring-1 ring-line">
         <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-baseline">
           <p className="font-display text-2xl font-semibold">Invite a friend, get a free month</p>
           <p className="text-sm text-muted">
@@ -124,9 +124,9 @@ async function DashboardContent() {
 
 export default function Dashboard() {
   return (
-    <section className="bg-cream py-12 sm:py-16">
+    <section className="bg-snow py-12 sm:py-16">
       <div className="container-page">
-        <Suspense fallback={<div className="h-96 animate-pulse rounded-3xl bg-sand" aria-label="Loading your dashboard" />}>
+        <Suspense fallback={<div className="h-96 animate-pulse rounded-2xl bg-ice" aria-label="Loading your dashboard" />}>
           <DashboardContent />
         </Suspense>
       </div>

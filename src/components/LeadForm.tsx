@@ -42,7 +42,7 @@ export function LeadForm({
 
   if (status === "done") {
     return (
-      <p role="status" className={`rounded-2xl px-4 py-3 text-sm font-medium ${light ? "bg-cream/10 text-cream" : "bg-sage-soft text-sage-deep"}`}>
+      <p role="status" className={`rounded-2xl px-4 py-3 text-sm font-medium ${light ? "bg-snow/10 text-snow" : "bg-ice text-teal"}`}>
         {doneMessage}
       </p>
     );
@@ -62,20 +62,20 @@ export function LeadForm({
         value={email}
         onChange={(e) => setEmail(e.target.value)}
         className={`min-w-0 flex-1 rounded-full px-4 py-2.5 text-sm outline-none ring-1 ${
-          light ? "bg-cream/10 text-cream placeholder:text-cream/50 ring-cream/20 focus:ring-cream/60" : "bg-white text-ink ring-line focus:ring-ink/40"
+          light ? "bg-snow/10 text-snow placeholder:text-snow/50 ring-snow/20 focus:ring-snow/60" : "bg-white text-petrol ring-line focus:ring-petrol/40"
         }`}
       />
       <button
         type="submit"
         disabled={status === "sending"}
         className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-colors disabled:opacity-60 ${
-          light ? "bg-coral text-ink hover:bg-coral-soft" : "bg-ink text-cream hover:bg-ink-soft"
+          light ? "bg-citron text-petrol hover:bg-citron-soft" : "bg-petrol text-snow hover:bg-petrol-soft"
         }`}
       >
         {status === "sending" ? "Sending…" : cta}
       </button>
       {status === "error" ? (
-        <p role="alert" className="text-sm text-coral-deep sm:basis-full">
+        <p role="alert" className="text-sm text-teal-deep sm:basis-full">
           Something went wrong. Please try again.
         </p>
       ) : null}

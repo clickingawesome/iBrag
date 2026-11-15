@@ -34,7 +34,7 @@ export default async function AudiencePage({ params }: PageProps<"/for/[slug]">)
           { name: a.name, path: `/for/${a.slug}` },
         ])}
       />
-      <section className="bg-cream">
+      <section className="bg-snow">
         <div className="container-page py-14 sm:py-20">
           <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Who it's for" }, { name: a.name }]} />
           <p className="eyebrow">For {a.name.toLowerCase()}</p>
@@ -57,7 +57,7 @@ export default async function AudiencePage({ params }: PageProps<"/for/[slug]">)
             <p className="eyebrow">Sound familiar?</p>
             <ul className="mt-4 space-y-3">
               {a.pains.map((p) => (
-                <li key={p} className="rounded-2xl bg-cream px-4 py-3 ring-1 ring-line">
+                <li key={p} className="rounded-2xl bg-snow px-4 py-3 ring-1 ring-line">
                   {p}
                 </li>
               ))}
@@ -67,9 +67,9 @@ export default async function AudiencePage({ params }: PageProps<"/for/[slug]">)
             <p className="eyebrow">How we help</p>
             <div className="mt-4 grid gap-5 sm:grid-cols-3">
               {a.howWeHelp.map((h) => (
-                <div key={h.title} className="rounded-3xl bg-sand p-6">
+                <div key={h.title} className="rounded-2xl bg-ice p-6">
                   <h2 className="text-xl font-semibold">{h.title}</h2>
-                  <p className="mt-2 text-sm leading-relaxed text-ink-soft">{h.body}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-petrol-soft">{h.body}</p>
                 </div>
               ))}
             </div>
@@ -80,7 +80,7 @@ export default async function AudiencePage({ params }: PageProps<"/for/[slug]">)
                 return (
                   <Link key={s} href={`/features/${s}`} className="group rounded-2xl bg-white p-5 ring-1 ring-line hover:shadow-soft">
                     <p className="flex items-center gap-2 font-semibold">
-                      {f.name} <Arrow className="text-muted group-hover:text-ink" />
+                      {f.name} <Arrow className="text-muted group-hover:text-petrol" />
                     </p>
                     <p className="mt-1 text-sm text-muted">{f.short}</p>
                   </Link>

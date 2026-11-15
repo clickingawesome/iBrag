@@ -12,22 +12,22 @@ export function PricingCards({ compact = false }: { compact?: boolean }) {
       {tiers.map((t) => (
         <div
           key={t.id}
-          className={`relative flex flex-col rounded-[2rem] p-7 sm:p-8 ${
-            t.popular ? "bg-ink text-cream shadow-lift lg:-mt-4 lg:mb-[-1rem]" : "bg-white ring-1 ring-line"
+          className={`relative flex flex-col rounded-2xl p-7 sm:p-8 ${
+            t.popular ? "bg-white shadow-lift ring-2 ring-teal lg:-mt-4 lg:mb-[-1rem]" : "bg-white ring-1 ring-line shadow-soft"
           }`}
         >
           {t.popular ? (
-            <span className="absolute -top-3 left-7 rounded-full bg-coral px-3 py-1 text-xs font-bold uppercase tracking-wider text-ink">
+            <span className="absolute -top-3 left-7 rounded-full bg-citron px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-petrol">
               Most popular
             </span>
           ) : null}
-          <h3 className="text-2xl font-semibold">{t.name}</h3>
-          <p className={`mt-2 text-sm ${t.popular ? "text-cream/75" : "text-muted"}`}>{t.for}</p>
+          <h3 className="font-sans text-xs font-extrabold uppercase tracking-[0.13em] text-teal-deep">{t.name}</h3>
+          <p className={`mt-2 text-sm text-muted`}>{t.for}</p>
           <p className="mt-6 flex items-baseline gap-2">
-            <span className="font-display text-5xl font-semibold">${t.price}</span>
-            <span className={`text-sm ${t.popular ? "text-cream/70" : "text-muted"}`}>one-time</span>
+            <span className="font-sans text-5xl font-extrabold tracking-tight tabular-nums">${t.price}</span>
+            <span className={`text-sm text-muted`}>one-time</span>
           </p>
-          <p className={`mt-1 text-sm font-medium ${t.popular ? "text-coral" : "text-sage-deep"}`}>{t.membership}</p>
+          <p className={`mt-1 text-sm font-medium text-teal-deep`}>{t.membership}</p>
           {!compact ? (
             <ul className="mt-6 space-y-3 text-sm">
               {t.highlights.map((h) => (
@@ -36,7 +36,7 @@ export function PricingCards({ compact = false }: { compact?: boolean }) {
                     <span className="font-semibold">{h}</span>
                   ) : (
                     <>
-                      <Check className={t.popular ? "text-ink" : "text-sage-deep"} />
+                      <Check className="text-teal" />
                       <span>{h}</span>
                     </>
                   )}
@@ -45,10 +45,10 @@ export function PricingCards({ compact = false }: { compact?: boolean }) {
             </ul>
           ) : null}
           {t.addOn && !compact ? (
-            <p className={`mt-5 rounded-2xl px-4 py-3 text-sm ${t.popular ? "bg-cream/10" : "bg-sand"}`}>{t.addOn}</p>
+            <p className={`mt-5 rounded-2xl px-4 py-3 text-sm bg-ice`}>{t.addOn}</p>
           ) : null}
           <div className="mt-auto pt-8">
-            <ButtonLink href={`/login?plan=${t.id}`} variant={t.popular ? "light" : "primary"} className="w-full">
+            <ButtonLink href={`/login?plan=${t.id}`} variant={t.popular ? "primary" : "outline"} className="w-full">
               Choose {t.name}
             </ButtonLink>
           </div>
@@ -60,10 +60,10 @@ export function PricingCards({ compact = false }: { compact?: boolean }) {
 
 export function Promises() {
   return (
-    <ul className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-ink-soft">
+    <ul className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-petrol-soft">
       {promises.map((p) => (
         <li key={p} className="flex items-center gap-2">
-          <Check className="text-sage-deep" />
+          <Check className="text-teal" />
           {p}
         </li>
       ))}
@@ -74,7 +74,7 @@ export function Promises() {
 export function PostCard({ post }: { post: Post }) {
   const author = site.founders[post.author];
   return (
-    <article className="group flex flex-col overflow-hidden rounded-3xl bg-white ring-1 ring-line transition-shadow hover:shadow-soft">
+    <article className="group flex flex-col overflow-hidden rounded-2xl bg-white ring-1 ring-line transition-shadow hover:shadow-soft">
       <Link href={`/blog/${post.slug}`} className="relative block aspect-[16/9] overflow-hidden" tabIndex={-1} aria-hidden="true">
         <Image src={post.image} alt="" fill sizes="(min-width: 1024px) 33vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
       </Link>
@@ -100,9 +100,9 @@ export function StageGrid() {
       {stages.map((s, i) => {
         const items = features.filter((f) => f.stage === s.name);
         return (
-          <div key={s.name} className="rounded-3xl bg-white p-6 ring-1 ring-line">
+          <div key={s.name} className="rounded-2xl bg-white p-6 ring-1 ring-line">
             <div className="flex items-center gap-3">
-              <span className="grid h-9 w-9 place-items-center rounded-full bg-coral-soft font-display text-lg font-semibold text-coral-deep">
+              <span className="grid h-9 w-9 place-items-center rounded-full bg-citron-soft font-display text-lg font-semibold text-teal-deep">
                 {i + 1}
               </span>
               <h3 className="text-xl font-semibold">{s.name}</h3>
@@ -111,17 +111,17 @@ export function StageGrid() {
             <ul className="mt-4 space-y-2">
               {items.map((f) => (
                 <li key={f.slug}>
-                  <Link href={`/features/${f.slug}`} className="group flex items-center justify-between gap-3 rounded-xl bg-cream px-3.5 py-2.5 text-sm font-medium hover:bg-sand">
+                  <Link href={`/features/${f.slug}`} className="group flex items-center justify-between gap-3 rounded-xl bg-snow px-3.5 py-2.5 text-sm font-medium hover:bg-ice">
                     {f.name}
-                    <Arrow className="text-muted group-hover:text-ink" />
+                    <Arrow className="text-muted group-hover:text-petrol" />
                   </Link>
                 </li>
               ))}
               {s.name === "Know" ? (
                 <li>
-                  <Link href="/quizzes" className="group flex items-center justify-between gap-3 rounded-xl bg-cream px-3.5 py-2.5 text-sm font-medium hover:bg-sand">
+                  <Link href="/quizzes" className="group flex items-center justify-between gap-3 rounded-xl bg-snow px-3.5 py-2.5 text-sm font-medium hover:bg-ice">
                     Free quizzes
-                    <Arrow className="text-muted group-hover:text-ink" />
+                    <Arrow className="text-muted group-hover:text-petrol" />
                   </Link>
                 </li>
               ) : null}
@@ -141,13 +141,13 @@ export function CtaBand({
   body?: string;
 }) {
   return (
-    <section className="bg-cream py-16 sm:py-24">
+    <section className="bg-snow py-16 sm:py-24">
       <div className="container-page">
-        <div className="relative overflow-hidden rounded-[2.5rem] bg-ink px-6 py-14 text-center text-cream sm:px-12">
-          <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-coral/25 blur-3xl" />
-          <div aria-hidden="true" className="pointer-events-none absolute -bottom-20 -left-10 h-64 w-64 rounded-full bg-sage/30 blur-3xl" />
+        <div className="relative overflow-hidden rounded-2xl bg-petrol px-6 py-14 text-center text-snow sm:px-12">
+          <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-citron/25 blur-3xl" />
+          <div aria-hidden="true" className="pointer-events-none absolute -bottom-20 -left-10 h-64 w-64 rounded-full bg-teal/30 blur-3xl" />
           <h2 className="relative mx-auto max-w-2xl text-3xl font-semibold text-balance sm:text-4xl">{title}</h2>
-          <p className="relative mx-auto mt-4 max-w-xl text-cream/80">{body}</p>
+          <p className="relative mx-auto mt-4 max-w-xl text-snow/80">{body}</p>
           <div className="relative mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <ButtonLink href="/quizzes/interview-ready" variant="light" size="lg">
               Take the free quiz
@@ -166,8 +166,8 @@ export function AuthorBox({ who }: { who: "nicole" | "nick" }) {
   const f = site.founders[who];
   const id = who === "nicole" ? "nicole-irmo" : "nick-irmo";
   return (
-    <aside className="flex gap-4 rounded-3xl bg-white p-6 ring-1 ring-line">
-      <span aria-hidden="true" className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-sand font-display text-lg font-semibold text-ink">
+    <aside className="flex gap-4 rounded-2xl bg-white p-6 ring-1 ring-line">
+      <span aria-hidden="true" className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-ice font-display text-lg font-semibold text-petrol">
         {f.initials}
       </span>
       <div>
@@ -176,7 +176,7 @@ export function AuthorBox({ who }: { who: "nicole" | "nick" }) {
             {f.name}
           </Link>
         </p>
-        <p className="text-sm text-coral-deep">{f.role}</p>
+        <p className="text-sm text-teal-deep">{f.role}</p>
         <p className="mt-2 text-sm leading-relaxed text-muted">{f.bio}</p>
       </div>
     </aside>

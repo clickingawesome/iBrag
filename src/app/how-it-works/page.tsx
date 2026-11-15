@@ -44,10 +44,10 @@ export default function HowItWorks() {
           <ol className="relative space-y-6 border-l-2 border-dashed border-line pl-8 sm:pl-12">
             {stages.map((s, i) => (
               <li key={s.name} className="relative">
-                <span className="absolute -left-[3.05rem] top-6 grid h-10 w-10 place-items-center rounded-full bg-coral font-display text-lg font-semibold text-ink sm:-left-[4.05rem]">
+                <span className="absolute -left-[3.05rem] top-6 grid h-10 w-10 place-items-center rounded-full bg-citron font-display text-lg font-semibold text-petrol sm:-left-[4.05rem]">
                   {i + 1}
                 </span>
-                <div className="rounded-[2rem] bg-cream p-7 ring-1 ring-line sm:p-9">
+                <div className="rounded-2xl bg-snow p-7 ring-1 ring-line sm:p-9">
                   <h2 className="text-2xl font-semibold sm:text-3xl">{s.name}</h2>
                   <p className="mt-1 text-lg text-muted">{s.line}</p>
                   <div className="mt-6 grid gap-4 md:grid-cols-2">
@@ -56,7 +56,7 @@ export default function HowItWorks() {
                       .map((f) => (
                         <Link key={f.slug} href={`/features/${f.slug}`} className="group rounded-2xl bg-white p-5 ring-1 ring-line hover:shadow-soft">
                           <p className="flex items-center gap-2 font-semibold">
-                            {f.name} <Arrow className="text-muted group-hover:text-ink" />
+                            {f.name} <Arrow className="text-muted group-hover:text-petrol" />
                           </p>
                           <p className="mt-1 text-sm leading-relaxed text-muted">{f.short}</p>
                         </Link>
@@ -64,7 +64,7 @@ export default function HowItWorks() {
                     {s.name === "Know" ? (
                       <Link href="/quizzes" className="group rounded-2xl bg-white p-5 ring-1 ring-line hover:shadow-soft">
                         <p className="flex items-center gap-2 font-semibold">
-                          Free quizzes <Arrow className="text-muted group-hover:text-ink" />
+                          Free quizzes <Arrow className="text-muted group-hover:text-petrol" />
                         </p>
                         <p className="mt-1 text-sm leading-relaxed text-muted">Work style and interview readiness, no sign-up needed.</p>
                       </Link>

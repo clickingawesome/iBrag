@@ -3,7 +3,7 @@ import { ButtonLink } from "@/components/ui";
 
 export default function NotFound() {
   return (
-    <section className="bg-cream py-24">
+    <section className="bg-snow py-24">
       <div className="container-page max-w-2xl text-center">
         <p className="eyebrow">404</p>
         <h1 className="mt-3 text-4xl font-semibold sm:text-5xl">This page went quiet on us.</h1>
@@ -17,7 +17,7 @@ export default function NotFound() {
           </ButtonLink>
         </div>
         <p className="mt-8 text-sm text-muted">
-          Or try a <Link href="/quizzes" className="font-semibold text-coral-deep underline underline-offset-4">free 2-minute quiz</Link>.
+          Or try a <Link href="/quizzes" className="font-semibold text-teal-deep underline underline-offset-4">free 2-minute quiz</Link>.
         </p>
       </div>
     </section>

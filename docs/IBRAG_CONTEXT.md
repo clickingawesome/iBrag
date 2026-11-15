@@ -45,7 +45,7 @@ Use their real names and roles for E-E-A-T (author bylines, About page, LinkedIn
 - Avoid: hype, hustle-culture language, "crush it," fake urgency, shame, jargon, guaranteed outcomes.
 - LinkedIn copy: natural flowing paragraphs, about a 6th-grade reading level, no arrow lists or one-line-paragraph "broetry."
 
-**Visual identity (working):** cream background `#FBF7F1`, ink navy `#1F2A44`, coral `#F26B4E` (fills; use darker coral `#C2452B` for text), sage `#7FA58A`, sand `#EFE6D8`. Headings in a warm serif (Fraunces), body in Inter. Warm editorial photography and textured flat illustrations (made in OpenArt). Three logo concepts are in `/brand` for review.
+**Visual identity (locked):** palette 5B "Bright Horizons": Petrol `#193F52` (text, dark surfaces), Teal `#087F83` (secondary actions, links; `#06676A` for small text), Citron `#D8E975` (primary buttons and deliberate emphasis only, never text on light), Ice Aqua `#E1EEF0`, Cool White `#F6F8F7`. Typography T11: Fraunces for marketing display and editorial headings; Manrope for body, UI, navigation, buttons, forms, dashboard and numbers. Logo: the *original spark* direction (iBrag + eight-spoke spark); the site uses a placeholder typographic lockup until a vector master exists. Component rules live in the UI Component Library v1 spec (8px controls, 12–16px cards, 44px touch targets, `#1C697B` focus ring, WCAG 2.2 AA).
 
 ---
 
@@ -177,7 +177,7 @@ One career profile powers six stages:
 
 ## 12. Open decisions
 
-- Which logo concept (A wordmark, B speech-bubble icon, C badge emblem).
+- Clean vector/transparent master of the Spark logo, and an approved favicon.
 - Final domain and short share domain.
 - Hire a contract developer vs build more with Claude Code.
 - Reviewer pay rates (~$25 focused review, ~$50 deep review) and who reviews at launch.

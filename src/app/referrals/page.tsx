@@ -38,8 +38,8 @@ export default function Referrals() {
         />
         <div className="mx-auto mt-12 grid max-w-5xl gap-5 md:grid-cols-3">
           {steps.map((s, i) => (
-            <div key={s.title} className="rounded-3xl bg-white p-7 ring-1 ring-line">
-              <span className="grid h-10 w-10 place-items-center rounded-full bg-coral-soft font-display text-lg font-semibold text-coral-deep">{i + 1}</span>
+            <div key={s.title} className="rounded-2xl bg-white p-7 ring-1 ring-line">
+              <span className="grid h-10 w-10 place-items-center rounded-full bg-citron-soft font-display text-lg font-semibold text-teal-deep">{i + 1}</span>
               <h2 className="mt-4 text-xl font-semibold">{s.title}</h2>
               <p className="mt-2 text-muted">{s.body}</p>
             </div>

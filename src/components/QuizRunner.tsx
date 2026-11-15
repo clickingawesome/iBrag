@@ -58,7 +58,7 @@ export function QuizRunner({ quiz, shareUrl }: { quiz: Quiz; shareUrl: string })
 
   if (result) {
     return (
-      <div className="rounded-[2rem] bg-white p-7 ring-1 ring-line sm:p-10" aria-live="polite">
+      <div className="rounded-2xl bg-white p-7 ring-1 ring-line sm:p-10" aria-live="polite">
         <p className="eyebrow">Your result</p>
         <h2 className="mt-2 text-3xl font-semibold sm:text-4xl">{result.title}</h2>
         {score !== null ? (
@@ -69,23 +69,23 @@ export function QuizRunner({ quiz, shareUrl }: { quiz: Quiz; shareUrl: string })
                 {score} / {max}
               </span>
             </div>
-            <div className="mt-2 h-3 overflow-hidden rounded-full bg-sand">
-              <div className="h-full rounded-full bg-sage" style={{ width: `${Math.round((score / max) * 100)}%` }} />
+            <div className="mt-2 h-3 overflow-hidden rounded-full bg-ice">
+              <div className="h-full rounded-full bg-teal" style={{ width: `${Math.round((score / max) * 100)}%` }} />
             </div>
           </div>
         ) : null}
-        <p className="mt-5 text-lg leading-relaxed text-ink-soft">{result.summary}</p>
+        <p className="mt-5 text-lg leading-relaxed text-petrol-soft">{result.summary}</p>
         <p className="mt-6 font-semibold">What to do next</p>
         <ul className="mt-3 space-y-2.5">
           {result.tips.map((t) => (
             <li key={t} className="flex gap-3">
-              <Check className="text-sage-deep" />
+              <Check className="text-teal" />
               <span>{t}</span>
             </li>
           ))}
         </ul>
 
-        <div className="mt-8 rounded-3xl bg-cream p-6 ring-1 ring-line">
+        <div className="mt-8 rounded-2xl bg-snow p-6 ring-1 ring-line">
           <p className="font-semibold">Want the full playbook for your result?</p>
           <p className="mt-1 text-sm text-muted">We&apos;ll email your results plus our free 20-prompt job search guide. No spam, unsubscribe anytime.</p>
           <div className="mt-4">
@@ -112,19 +112,19 @@ export function QuizRunner({ quiz, shareUrl }: { quiz: Quiz; shareUrl: string })
   const q = quiz.questions[step];
   const progress = Math.round((step / quiz.questions.length) * 100);
   return (
-    <div className="rounded-[2rem] bg-white p-7 ring-1 ring-line sm:p-10">
+    <div className="rounded-2xl bg-white p-7 ring-1 ring-line sm:p-10">
       <div className="flex items-center justify-between text-sm text-muted">
         <span>
           Question {step + 1} of {quiz.questions.length}
         </span>
         {step > 0 ? (
-          <button type="button" onClick={() => setStep(step - 1)} className="font-semibold text-ink hover:underline">
+          <button type="button" onClick={() => setStep(step - 1)} className="font-semibold text-petrol hover:underline">
             Back
           </button>
         ) : null}
       </div>
-      <div className="mt-3 h-2 overflow-hidden rounded-full bg-sand" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
-        <div className="h-full rounded-full bg-coral transition-all" style={{ width: `${progress}%` }} />
+      <div className="mt-3 h-2 overflow-hidden rounded-full bg-ice" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
+        <div className="h-full rounded-full bg-citron transition-all" style={{ width: `${progress}%` }} />
       </div>
       <fieldset className="mt-8">
         <legend className="font-display text-2xl font-semibold leading-snug sm:text-3xl">{q.q}</legend>
@@ -135,7 +135,7 @@ export function QuizRunner({ quiz, shareUrl }: { quiz: Quiz; shareUrl: string })
               type="button"
               onClick={() => choose(i)}
               className={`rounded-2xl px-5 py-4 text-left font-medium ring-1 transition-colors ${
-                answers[step] === i ? "bg-coral-soft ring-coral" : "bg-cream ring-line hover:bg-sand"
+                answers[step] === i ? "bg-citron-soft ring-citron" : "bg-snow ring-line hover:bg-ice"
               }`}
             >
               {o.label}

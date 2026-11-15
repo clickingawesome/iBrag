@@ -32,7 +32,7 @@ export default function Partners() {
             />
           </div>
           <div className="lg:col-span-5">
-            <div className="rounded-[2rem] bg-white p-7 ring-1 ring-line">
+            <div className="rounded-2xl bg-white p-7 ring-1 ring-line">
               <p className="font-display text-2xl font-semibold">Become a founding partner</p>
               <p className="mt-2 text-sm text-muted">We&apos;re signing our first 20 partners now. Leave your email and we&apos;ll reach out within two business days.</p>
               <div className="mt-5">
@@ -43,9 +43,9 @@ export default function Partners() {
         </div>
       </Section>
       <Section tone="white">
-        <div className="overflow-hidden rounded-3xl ring-1 ring-line">
+        <div className="overflow-hidden rounded-2xl ring-1 ring-line">
           <table className="w-full text-left text-sm">
-            <thead className="bg-sand text-ink">
+            <thead className="bg-ice text-petrol">
               <tr>
                 <th scope="col" className="p-5 font-semibold">Partner type</th>
                 <th scope="col" className="hidden p-5 font-semibold md:table-cell">How you&apos;d use iBrag</th>

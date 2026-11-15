@@ -25,7 +25,7 @@ export default function BlogIndex() {
           title="Straight talk from the hiring side"
           intro="No hustle-culture noise. Just what hiring managers actually look for, and how to show it."
         />
-        <article className="mt-12 grid overflow-hidden rounded-[2rem] bg-white ring-1 ring-line lg:grid-cols-2">
+        <article className="mt-12 grid overflow-hidden rounded-2xl bg-white ring-1 ring-line lg:grid-cols-2">
           <Link href={`/blog/${featured.slug}`} className="relative block aspect-[16/9] lg:aspect-auto" tabIndex={-1} aria-hidden="true">
             <Image src={featured.image} alt="" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" priority />
           </Link>

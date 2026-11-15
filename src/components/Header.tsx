@@ -166,8 +166,8 @@ export function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line/80 bg-cream/90 backdrop-blur supports-[backdrop-filter]:bg-cream/75">
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:rounded-md focus:bg-ink focus:px-3 focus:py-2 focus:text-cream">
+    <header className="sticky top-0 z-50 border-b border-line/80 bg-snow/90 backdrop-blur supports-[backdrop-filter]:bg-snow/75">
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:rounded-md focus:bg-petrol focus:px-3 focus:py-2 focus:text-snow">
         Skip to content
       </a>
       <div ref={navRef} className="container-page flex h-16 items-center justify-between gap-6" onMouseLeave={leave}>
@@ -183,7 +183,7 @@ export function Header() {
                   aria-controls={`mega-${i}`}
                   onClick={() => setOpen(open === i ? null : i)}
                   className={`flex items-center gap-1 rounded-full px-4 py-2 text-[0.95rem] font-medium transition-colors ${
-                    open === i ? "bg-sand text-ink" : "text-ink-soft hover:text-ink"
+                    open === i ? "bg-ice text-petrol" : "text-petrol-soft hover:text-petrol"
                   }`}
                 >
                   {p.label}
@@ -197,7 +197,7 @@ export function Header() {
               <li key={l.href} onMouseEnter={() => setOpen(null)}>
                 <Link
                   href={l.href}
-                  className={`rounded-full px-4 py-2 text-[0.95rem] font-medium ${pathname === l.href ? "text-ink" : "text-ink-soft hover:text-ink"}`}
+                  className={`rounded-full px-4 py-2 text-[0.95rem] font-medium ${pathname === l.href ? "text-petrol" : "text-petrol-soft hover:text-petrol"}`}
                 >
                   {l.label}
                 </Link>
@@ -207,7 +207,7 @@ export function Header() {
         </nav>
 
         <div className="hidden items-center gap-2 lg:flex">
-          <Link href="/login" className="rounded-full px-4 py-2 text-sm font-semibold text-ink hover:bg-sand">
+          <Link href="/login" className="rounded-full px-4 py-2 text-sm font-semibold text-petrol hover:bg-ice">
             Log in
           </Link>
           <Link href="/pricing" className={buttonClass("primary")}>
@@ -239,7 +239,7 @@ export function Header() {
             id={`mega-${i}`}
             hidden={open !== i}
             onMouseEnter={() => enter(i)}
-            className="absolute inset-x-0 top-16 hidden border-b border-line bg-cream shadow-lift lg:block"
+            className="absolute inset-x-0 top-16 hidden border-b border-line bg-snow shadow-lift lg:block"
           >
             <div className="container-page grid grid-cols-12 gap-8 py-10">
               <div className={`grid gap-8 ${p.card ? "col-span-8" : "col-span-12"}`} style={{ gridTemplateColumns: `repeat(${p.columns.length}, minmax(0, 1fr))` }}>
@@ -252,7 +252,7 @@ export function Header() {
                       {col.links.map((l) => (
                         <li key={l.href}>
                           <Link href={l.href} className="group block rounded-2xl px-3 py-2.5 -mx-3 hover:bg-white">
-                            <span className="flex items-center gap-1.5 font-semibold text-ink">
+                            <span className="flex items-center gap-1.5 font-semibold text-petrol">
                               {l.label}
                               <Arrow className="opacity-0 transition-opacity group-hover:opacity-100" />
                             </span>
@@ -265,7 +265,7 @@ export function Header() {
                 ))}
               </div>
               {p.card ? (
-                <Link href={p.card.href} className="group col-span-4 overflow-hidden rounded-3xl bg-white ring-1 ring-line hover:shadow-soft">
+                <Link href={p.card.href} className="group col-span-4 overflow-hidden rounded-2xl bg-white ring-1 ring-line hover:shadow-soft">
                   <div className="relative aspect-[16/9]">
                     <Image src={p.card.image} alt={p.card.alt} fill sizes="400px" className="object-cover" />
                   </div>
@@ -282,7 +282,7 @@ export function Header() {
       </div>
 
       {/* Mobile drawer */}
-      <div id="mobile-menu" hidden={!mobile} className="fixed inset-x-0 bottom-0 top-16 overflow-y-auto bg-cream lg:hidden">
+      <div id="mobile-menu" hidden={!mobile} className="fixed inset-x-0 bottom-0 top-16 overflow-y-auto bg-snow lg:hidden">
         <nav aria-label="Mobile" className="container-page py-6">
           <ul className="divide-y divide-line">
             {panels.map((p, i) => (

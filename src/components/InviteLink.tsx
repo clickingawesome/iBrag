@@ -12,7 +12,7 @@ export function InviteLink({ url }: { url: string }) {
           readOnly
           value={url}
           aria-label="Your invite link"
-          className="min-w-0 flex-1 rounded-full bg-cream px-4 py-2.5 text-sm ring-1 ring-line"
+          className="min-w-0 flex-1 rounded-full bg-snow px-4 py-2.5 text-sm ring-1 ring-line"
           onFocus={(e) => e.currentTarget.select()}
         />
         <button
@@ -24,7 +24,7 @@ export function InviteLink({ url }: { url: string }) {
               setTimeout(() => setCopied(false), 2000);
             } catch {}
           }}
-          className="rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-cream hover:bg-ink-soft"
+          className="rounded-full bg-petrol px-5 py-2.5 text-sm font-semibold text-snow hover:bg-petrol-soft"
         >
           {copied ? "Copied" : "Copy link"}
         </button>

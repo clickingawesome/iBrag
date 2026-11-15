@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource-variable/inter";
+import "@fontsource-variable/manrope";
 import "@fontsource-variable/fraunces";
 import "./globals.css";
 import { GoogleAnalytics } from "@next/third-parties/google";
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#fbf7f1",
+  themeColor: "#f6f8f7",
   width: "device-width",
   initialScale: 1,
 };

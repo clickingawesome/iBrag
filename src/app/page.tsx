@@ -67,8 +67,8 @@ export default function Home() {
       <JsonLd data={faqSchema(faqs.slice(0, 6))} />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-cream">
-        <div aria-hidden="true" className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-coral-soft blur-3xl" />
+      <section className="relative overflow-hidden border-b border-line bg-ice">
+        <div aria-hidden="true" className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-white/60 blur-3xl" />
         <div className="container-page relative grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-12 lg:py-24">
           <div className="lg:col-span-6">
             <p className="eyebrow">Career prep from the hiring side of the desk</p>
@@ -88,12 +88,12 @@ export default function Home() {
               </ButtonLink>
             </div>
             <p className="mt-6 flex items-center gap-2 text-sm text-muted">
-              <Check className="text-sage-deep" />
+              <Check className="text-teal" />
               No trials, no traps, no bots. Cancel in one click.
             </p>
           </div>
           <div className="relative lg:col-span-6">
-            <div className="relative mx-auto aspect-[4/5] max-w-md overflow-hidden rounded-[2.5rem] shadow-lift lg:max-w-none">
+            <div className="relative mx-auto aspect-[4/5] max-w-md overflow-hidden rounded-2xl shadow-lift lg:max-w-none">
               <Image
                 src="/images/hero-kitchen-table.webp"
                 alt="A woman at her kitchen table with a laptop, coffee and a marked-up resume, looking quietly determined"
@@ -103,19 +103,19 @@ export default function Home() {
                 className="object-cover"
               />
             </div>
-            <div className="absolute -left-2 bottom-10 w-60 rounded-3xl bg-white p-4 shadow-lift ring-1 ring-line sm:-left-8">
+            <div className="absolute -left-2 bottom-10 w-60 rounded-2xl bg-white p-4 shadow-lift ring-1 ring-line sm:-left-8">
               <p className="text-xs font-semibold uppercase tracking-wider text-muted">Rubric Match · example</p>
               <p className="mt-1 font-display text-lg font-semibold">Must-haves found</p>
               <div className="mt-2 flex items-center gap-2">
-                <div className="h-2 flex-1 overflow-hidden rounded-full bg-sand">
-                  <div className="h-full w-5/6 rounded-full bg-sage" />
+                <div className="h-2 flex-1 overflow-hidden rounded-full bg-ice">
+                  <div className="h-full w-5/6 rounded-full bg-teal" />
                 </div>
                 <span className="text-sm font-semibold">5 of 6</span>
               </div>
               <p className="mt-2 text-xs text-muted">Missing: proof of budget ownership</p>
             </div>
-            <div className="absolute -right-2 top-8 hidden w-56 rounded-3xl bg-white p-4 shadow-lift ring-1 ring-line sm:block sm:-right-6">
-              <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-coral-deep">
+            <div className="absolute -right-2 top-8 hidden w-56 rounded-2xl bg-white p-4 shadow-lift ring-1 ring-line sm:block sm:-right-6">
+              <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-teal-deep">
                 <Sparkle className="h-3 w-3" /> Likely question
               </p>
               <p className="mt-1.5 text-sm font-medium leading-snug">
@@ -135,7 +135,7 @@ export default function Home() {
         />
         <div className="mt-12 grid gap-5 md:grid-cols-3">
           {truths.map((t) => (
-            <div key={t.title} className="rounded-3xl bg-cream p-7 ring-1 ring-line">
+            <div key={t.title} className="rounded-2xl bg-snow p-7 ring-1 ring-line">
               <h3 className="text-xl font-semibold leading-snug">{t.title}</h3>
               <p className="mt-3 leading-relaxed text-muted">{t.body}</p>
             </div>
@@ -147,20 +147,20 @@ export default function Home() {
       <Section tone="ink">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <p className="eyebrow text-coral">Why it feels harder than it used to</p>
+            <p className="eyebrow text-citron">Why it feels harder than it used to</p>
             <h2 className="mt-3 text-3xl font-semibold text-balance sm:text-4xl">Everyone is using AI to apply. Everyone is using AI to screen.</h2>
-            <p className="mt-5 text-lg leading-relaxed text-cream/75">
+            <p className="mt-5 text-lg leading-relaxed text-snow/75">
               The result is a sea of applications that all sound the same. iBrag is the bridge: we read the job the way a hiring manager does, help
               you prove each line with real evidence, then get you ready for the room.
             </p>
           </div>
           <div className="grid gap-4 lg:col-span-7">
             {stats.map((s) => (
-              <div key={s.figure} className="flex flex-col gap-2 rounded-3xl bg-cream/5 p-6 ring-1 ring-cream/10 sm:flex-row sm:items-center sm:gap-6">
-                <p className="font-display text-5xl font-semibold text-coral">{s.figure}</p>
+              <div key={s.figure} className="flex flex-col gap-2 rounded-2xl bg-snow/5 p-6 ring-1 ring-snow/10 sm:flex-row sm:items-center sm:gap-6">
+                <p className="font-display text-5xl font-semibold text-citron">{s.figure}</p>
                 <div>
-                  <p className="text-cream/90">{s.line}</p>
-                  <a href={s.href} target="_blank" rel="noopener" className="mt-1 inline-block text-xs text-cream/55 underline underline-offset-2 hover:text-cream">
+                  <p className="text-snow/90">{s.line}</p>
+                  <a href={s.href} target="_blank" rel="noopener" className="mt-1 inline-block text-xs text-snow/55 underline underline-offset-2 hover:text-snow">
                     Source: {s.source}
                   </a>
                 </div>
@@ -181,7 +181,7 @@ export default function Home() {
           <StageGrid />
         </div>
         <div className="mt-8">
-          <Link href="/how-it-works" className="inline-flex items-center gap-2 font-semibold text-coral-deep hover:underline">
+          <Link href="/how-it-works" className="inline-flex items-center gap-2 font-semibold text-teal-deep hover:underline">
             See the full walkthrough <Arrow />
           </Link>
         </div>
@@ -190,7 +190,7 @@ export default function Home() {
       {/* From the hiring desk */}
       <Section tone="sand">
         <div className="grid items-center gap-12 lg:grid-cols-2">
-          <div className="relative aspect-[3/2] overflow-hidden rounded-[2rem] shadow-soft">
+          <div className="relative aspect-[3/2] overflow-hidden rounded-2xl shadow-soft">
             <Image
               src="/images/resume-review.webp"
               alt="An experienced hiring manager pointing out a line on a resume to a younger candidate at a cafe"
@@ -209,7 +209,7 @@ export default function Home() {
             <ul className="mt-6 space-y-3">
               {deskNotes.map((n) => (
                 <li key={n} className="flex gap-3 rounded-2xl bg-white p-4 text-sm leading-relaxed ring-1 ring-line">
-                  <span aria-hidden="true" className="mt-0.5 font-display text-lg leading-none text-coral-deep">
+                  <span aria-hidden="true" className="mt-0.5 font-display text-lg leading-none text-teal-deep">
                     ✕
                   </span>
                   {n}
@@ -258,14 +258,14 @@ export default function Home() {
             },
           ].map((f, i) => (
             <div key={f.title} className="grid items-center gap-10 lg:grid-cols-2">
-              <div className={`relative aspect-[3/2] overflow-hidden rounded-[2rem] shadow-soft ${i % 2 ? "lg:order-2" : ""}`}>
+              <div className={`relative aspect-[3/2] overflow-hidden rounded-2xl shadow-soft ${i % 2 ? "lg:order-2" : ""}`}>
                 <Image src={f.image} alt={f.alt} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
               </div>
               <div>
                 <p className="eyebrow">{f.eyebrow}</p>
                 <h2 className="mt-3 text-3xl font-semibold text-balance sm:text-4xl">{f.title}</h2>
                 <p className="mt-4 text-lg leading-relaxed text-muted">{f.body}</p>
-                <Link href={f.href} className="mt-6 inline-flex items-center gap-2 font-semibold text-coral-deep hover:underline">
+                <Link href={f.href} className="mt-6 inline-flex items-center gap-2 font-semibold text-teal-deep hover:underline">
                   {f.link} <Arrow />
                 </Link>
               </div>
@@ -289,7 +289,7 @@ export default function Home() {
           <Promises />
         </div>
         <div className="mt-8 text-center">
-          <Link href="/pricing" className="inline-flex items-center gap-2 font-semibold text-coral-deep hover:underline">
+          <Link href="/pricing" className="inline-flex items-center gap-2 font-semibold text-teal-deep hover:underline">
             Compare everything in each plan <Arrow />
           </Link>
         </div>
@@ -299,7 +299,7 @@ export default function Home() {
       <Section tone="white">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <SectionHeading eyebrow="From the blog" title="Straight talk from the hiring side" />
-          <Link href="/blog" className="inline-flex items-center gap-2 font-semibold text-coral-deep hover:underline">
+          <Link href="/blog" className="inline-flex items-center gap-2 font-semibold text-teal-deep hover:underline">
             All articles <Arrow />
           </Link>
         </div>
@@ -316,8 +316,8 @@ export default function Home() {
           <div className="lg:col-span-4">
             <SectionHeading eyebrow="Questions" title="The honest answers" />
             <p className="mt-4 text-muted">
-              Still wondering? <Link href="/faq" className="font-semibold text-coral-deep underline underline-offset-4">Read the full FAQ</Link> or{" "}
-              <Link href="/contact" className="font-semibold text-coral-deep underline underline-offset-4">ask us</Link>.
+              Still wondering? <Link href="/faq" className="font-semibold text-teal-deep underline underline-offset-4">Read the full FAQ</Link> or{" "}
+              <Link href="/contact" className="font-semibold text-teal-deep underline underline-offset-4">ask us</Link>.
             </p>
           </div>
           <div className="lg:col-span-8">

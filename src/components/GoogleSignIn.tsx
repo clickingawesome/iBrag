@@ -33,9 +33,9 @@ export function GoogleSignIn({ configured }: { configured: boolean }) {
 
   if (!configured) {
     return (
-      <div className="rounded-2xl bg-sand p-5 text-sm leading-relaxed">
+      <div className="rounded-2xl bg-ice p-5 text-sm leading-relaxed">
         <p className="font-semibold">Sign-in opens at launch.</p>
-        <p className="mb-4 mt-1 text-ink-soft">
+        <p className="mb-4 mt-1 text-petrol-soft">
           Accounts aren&apos;t connected on this preview yet. Join the founding list{plan ? ` for ${plan.replace(/-/g, " ")}` : ""} and we&apos;ll
           tell you the moment they open, with your founding-member bonus.
         </p>
@@ -47,7 +47,7 @@ export function GoogleSignIn({ configured }: { configured: boolean }) {
   return (
     <div>
       {authError || error ? (
-        <p role="alert" className="mb-4 rounded-2xl bg-coral-soft px-4 py-3 text-sm text-ink">
+        <p role="alert" className="mb-4 rounded-2xl bg-citron-soft px-4 py-3 text-sm text-petrol">
           {error ?? "Sign-in didn't finish. Please try again."}
         </p>
       ) : null}
@@ -55,7 +55,7 @@ export function GoogleSignIn({ configured }: { configured: boolean }) {
         type="button"
         onClick={signIn}
         disabled={busy}
-        className="flex w-full items-center justify-center gap-3 rounded-full bg-white px-5 py-3.5 font-semibold text-ink shadow-soft ring-1 ring-line hover:ring-ink/30 disabled:opacity-60"
+        className="flex w-full items-center justify-center gap-3 rounded-full bg-white px-5 py-3.5 font-semibold text-petrol shadow-soft ring-1 ring-line hover:ring-petrol/30 disabled:opacity-60"
       >
         <svg viewBox="0 0 48 48" aria-hidden="true" className="h-5 w-5">
           <path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.1 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z" />

@@ -28,7 +28,7 @@ export default function QuizzesIndex() {
         />
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {quizzes.map((q) => (
-            <Link key={q.slug} href={`/quizzes/${q.slug}`} className="group overflow-hidden rounded-[2rem] bg-white ring-1 ring-line hover:shadow-soft">
+            <Link key={q.slug} href={`/quizzes/${q.slug}`} className="group overflow-hidden rounded-2xl bg-white ring-1 ring-line hover:shadow-soft">
               <div className="relative aspect-[16/9]">
                 <Image src={images[q.slug].src} alt={images[q.slug].alt} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
               </div>
@@ -36,7 +36,7 @@ export default function QuizzesIndex() {
                 <p className="eyebrow">Free · {q.minutes} minutes</p>
                 <h2 className="mt-2 text-2xl font-semibold leading-snug">{q.title}</h2>
                 <p className="mt-2 text-muted">{q.description}</p>
-                <p className="mt-5 inline-flex items-center gap-2 font-semibold text-coral-deep">
+                <p className="mt-5 inline-flex items-center gap-2 font-semibold text-teal-deep">
                   Start the quiz <Arrow />
                 </p>
               </div>

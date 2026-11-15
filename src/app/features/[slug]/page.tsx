@@ -38,7 +38,7 @@ export default async function FeaturePage({ params }: PageProps<"/features/[slug
           ]),
         ]}
       />
-      <section className="bg-cream">
+      <section className="bg-snow">
         <div className="container-page grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Product", href: "/how-it-works" }, { name: f.name }]} />
@@ -58,16 +58,16 @@ export default async function FeaturePage({ params }: PageProps<"/features/[slug
           </div>
           <div className="lg:col-span-5">
             {f.image ? (
-              <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-soft">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-soft">
                 <Image src={f.image} alt="" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" priority />
               </div>
             ) : (
-              <div className="rounded-[2rem] bg-white p-7 ring-1 ring-line">
+              <div className="rounded-2xl bg-white p-7 ring-1 ring-line">
                 <p className="eyebrow text-muted">What you get</p>
                 <ul className="mt-4 space-y-3">
                   {f.youGet.map((y) => (
                     <li key={y} className="flex gap-3">
-                      <Check className="text-sage-deep" />
+                      <Check className="text-teal" />
                       {y}
                     </li>
                   ))}
@@ -82,25 +82,25 @@ export default async function FeaturePage({ params }: PageProps<"/features/[slug
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <p className="eyebrow">The problem</p>
-            <p className="mt-3 font-display text-2xl leading-snug text-ink sm:text-3xl">{f.problem}</p>
+            <p className="mt-3 font-display text-2xl leading-snug text-petrol sm:text-3xl">{f.problem}</p>
           </div>
           <div className="lg:col-span-7">
             <p className="eyebrow">How it works</p>
             <ol className="mt-4 space-y-4">
               {f.steps.map((s, i) => (
-                <li key={s} className="flex gap-4 rounded-2xl bg-cream p-5 ring-1 ring-line">
-                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-ink text-sm font-semibold text-cream">{i + 1}</span>
+                <li key={s} className="flex gap-4 rounded-2xl bg-snow p-5 ring-1 ring-line">
+                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-petrol text-sm font-semibold text-snow">{i + 1}</span>
                   <span className="leading-relaxed">{s}</span>
                 </li>
               ))}
             </ol>
             {f.image ? (
-              <div className="mt-8 rounded-2xl bg-sage-soft p-6">
+              <div className="mt-8 rounded-2xl bg-ice p-6">
                 <p className="font-semibold">What you get</p>
                 <ul className="mt-3 grid gap-2 sm:grid-cols-2">
                   {f.youGet.map((y) => (
                     <li key={y} className="flex gap-2 text-sm">
-                      <Check className="text-sage-deep" />
+                      <Check className="text-teal" />
                       {y}
                     </li>
                   ))}
@@ -108,7 +108,7 @@ export default async function FeaturePage({ params }: PageProps<"/features/[slug
               </div>
             ) : null}
             <p className="mt-6 text-sm text-muted">
-              <strong className="text-ink">Which plans include it:</strong> {f.tiers}
+              <strong className="text-petrol">Which plans include it:</strong> {f.tiers}
             </p>
           </div>
         </div>
@@ -125,10 +125,10 @@ export default async function FeaturePage({ params }: PageProps<"/features/[slug
           <p className="eyebrow mb-4">Keep exploring</p>
           <div className="grid gap-4 md:grid-cols-3">
             {related.map((r) => (
-              <Link key={r.slug} href={`/features/${r.slug}`} className="group rounded-3xl bg-white p-6 ring-1 ring-line hover:shadow-soft">
+              <Link key={r.slug} href={`/features/${r.slug}`} className="group rounded-2xl bg-white p-6 ring-1 ring-line hover:shadow-soft">
                 <p className="text-xs font-semibold uppercase tracking-wider text-muted">{r.stage}</p>
                 <p className="mt-1 flex items-center gap-2 text-lg font-semibold">
-                  {r.name} <Arrow className="text-muted group-hover:text-ink" />
+                  {r.name} <Arrow className="text-muted group-hover:text-petrol" />
                 </p>
                 <p className="mt-1 text-sm text-muted">{r.short}</p>
               </Link>

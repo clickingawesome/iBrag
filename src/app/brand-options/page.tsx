@@ -19,10 +19,10 @@ const options = [
 export default function BrandOptions() {
   return (
     <Section>
-      <SectionHeading as="h1" eyebrow="Internal · not indexed" title="Pick a logo" intro="Three concepts generated in OpenArt. The site currently uses option A as live text." />
+      <SectionHeading as="h1" eyebrow="Internal · not indexed" title="Pick a logo" intro="Earlier OpenArt concepts, kept for reference. The chosen direction is the original Spark logo; the site uses a placeholder lockup until the vector master exists." />
       <div className="mt-10 grid gap-6 md:grid-cols-3">
         {options.map((o) => (
-          <figure key={o.src} className="overflow-hidden rounded-3xl bg-white ring-1 ring-line">
+          <figure key={o.src} className="overflow-hidden rounded-2xl bg-white ring-1 ring-line">
             <div className="relative aspect-square">
               <Image src={o.src} alt={`Logo concept ${o.name}`} fill sizes="33vw" className="object-cover" />
             </div>
@@ -33,7 +33,7 @@ export default function BrandOptions() {
           </figure>
         ))}
       </div>
-      <div className="mt-10 rounded-3xl bg-white p-8 ring-1 ring-line">
+      <div className="mt-10 rounded-2xl bg-white p-8 ring-1 ring-line">
         <p className="text-sm text-muted">Live wordmark on the site</p>
         <Wordmark className="mt-3 text-6xl" />
       </div>
