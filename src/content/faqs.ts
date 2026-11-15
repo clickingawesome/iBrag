@@ -1,0 +1,17 @@
+export type Faq = { q: string; a: string; group: "About iBrag" | "Pricing" | "Job search" | "Privacy" };
+
+export const faqs: Faq[] = [
+  { group: "About iBrag", q: "What is iBrag?", a: "iBrag is a career-presentation platform built from the hiring side of the desk. It helps you match your resume to what hiring managers actually score, build a personal site and brand, practice interviews with predicted questions, network with less awkwardness, and keep growing after you're hired." },
+  { group: "About iBrag", q: "Who is behind iBrag?", a: "iBrag was founded by Nicole Irmo, a VP of Marketing and hiring manager whose hiring-side playbook shapes the product, and Nick Irmo, a digital marketing strategist and entrepreneur who leads product and marketing." },
+  { group: "About iBrag", q: "Isn't 'brag' a little arrogant?", a: "Not the way we mean it. Bragging with receipts means every claim comes with proof: a number, a result, a link. That's not arrogance. It's making it easy for someone to say yes to you." },
+  { group: "About iBrag", q: "Is iBrag only for executives?", a: "No. It's for anyone serious about their earning potential, from early-career professionals to senior leaders, career changers and people returning to work." },
+  { group: "Pricing", q: "How much does iBrag cost?", a: "There are three one-time entry tiers: Launch Kit for $99, Interview Ready for $249 and Hired & Known for $799. Each includes membership (60 days, 90 days or 6 months). After that, membership is $29 a month or $249 a year, or $59 a month for Pro+ Brand." },
+  { group: "Pricing", q: "Is there a free trial?", a: "No trials. We think cheap trials that turn into surprise charges are one of the worst things about career tools. Instead, our quizzes, a free Rubric Match score and a 20-prompt job search guide are free with no sign-up." },
+  { group: "Pricing", q: "Can I cancel anytime?", a: "Yes. You get reminders before membership starts, you can pause or cancel in one click, and you get a full refund within 14 days of any renewal." },
+  { group: "Pricing", q: "How does the referral program work?", a: "Invite a friend with your personal link. When they join, you get a free month of membership. There's no limit on how many friends you can invite." },
+  { group: "Job search", q: "Do you apply to jobs for me?", a: "No. Auto-apply bots rarely work and can get your accounts flagged. We help you send fewer, better applications to the right roles, and reach the people hiring directly." },
+  { group: "Job search", q: "Does iBrag help me during a live interview?", a: "No, and on purpose. We prepare you before and debrief you after. We don't feed you answers during a real interview." },
+  { group: "Job search", q: "Will an AI-written resume get rejected?", a: "Recruiters aren't rejecting AI help; they're rejecting resumes that say nothing specific. iBrag keeps your resume in your voice and built from your real accomplishments, with numbers that hold up." },
+  { group: "Privacy", q: "Can I upload a recording of my interview?", a: "Only if everyone in the conversation agreed to be recorded. Illinois and about a dozen other states require all-party consent. Most members record a quick voice debrief right after the interview instead." },
+  { group: "Privacy", q: "Who can see my information?", a: "Only you, unless you publish your Brag Page. Human reviewers only see the transcripts or documents you send them. We don't sell your data or use it to train AI models." },
+];
