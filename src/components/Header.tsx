@@ -166,6 +166,7 @@ export function Header() {
   };
 
   return (
+    <>
     <header className="sticky top-0 z-50 border-b border-line/80 bg-snow/90 backdrop-blur supports-[backdrop-filter]:bg-snow/75">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:rounded-md focus:bg-petrol focus:px-3 focus:py-2 focus:text-snow">
         Skip to content
@@ -281,8 +282,10 @@ export function Header() {
         ))}
       </div>
 
+    </header>
+
       {/* Mobile drawer */}
-      <div id="mobile-menu" hidden={!mobile} className="fixed inset-x-0 bottom-0 top-16 overflow-y-auto bg-snow lg:hidden">
+      <div id="mobile-menu" hidden={!mobile} className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto overscroll-contain bg-snow lg:hidden">
         <nav aria-label="Mobile" className="container-page py-6">
           <ul className="divide-y divide-line">
             {panels.map((p, i) => (
@@ -328,6 +331,6 @@ export function Header() {
           </div>
         </nav>
       </div>
-    </header>
+    </>
   );
 }
