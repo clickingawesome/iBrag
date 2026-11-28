@@ -25,7 +25,7 @@ iBrag is a career-presentation platform built from the hiring side of the desk. 
 
 ## 2. Founders and expertise (E-E-A-T)
 
-- **Nicole Irmo** — VP of Marketing and a working hiring manager. **The hiring-manager perspective in iBrag comes from Nicole**: scanning resumes against a rubric built from the job description, scoring interviews the same way, and seeing the same avoidable mistakes over and over.
+- **Nicole Irmo** — Marketing executive and a working hiring manager (site title: "Marketing executive & hiring manager"; Nick's is "Business owner & digital marketing expert"). **The hiring-manager perspective in iBrag comes from Nicole**: scanning resumes against a rubric built from the job description, scoring interviews the same way, and seeing the same avoidable mistakes over and over.
 - **Nick Irmo** — Digital marketing strategist and entrepreneur (runs Clicking Awesome, irmomarketing.com). Deep experience in B2B marketing infrastructure, performance marketing and full-funnel lead generation across mortgage, financial services, HR tech and SaaS. Leads product, marketing and the build.
 
 Use their real names and roles for E-E-A-T (author bylines, About page, LinkedIn). Never invent credentials, employers, client names, testimonials or results.
@@ -45,7 +45,7 @@ Use their real names and roles for E-E-A-T (author bylines, About page, LinkedIn
 - Avoid: hype, hustle-culture language, "crush it," fake urgency, shame, jargon, guaranteed outcomes.
 - LinkedIn copy: natural flowing paragraphs, about a 6th-grade reading level, no arrow lists or one-line-paragraph "broetry."
 
-**Visual identity (locked):** palette 5B "Bright Horizons": Petrol `#193F52` (text, dark surfaces), Teal `#087F83` (secondary actions, links; `#06676A` for small text), Citron `#D8E975` (primary buttons and deliberate emphasis only, never text on light), Ice Aqua `#E1EEF0`, Cool White `#F6F8F7`. Typography T11: Fraunces for marketing display and editorial headings; Manrope for body, UI, navigation, buttons, forms, dashboard and numbers. Logo: the *original spark* direction (iBrag + eight-spoke spark); the site uses a placeholder typographic lockup until a vector master exists. Component rules live in the UI Component Library v1 spec (8px controls, 12–16px cards, 44px touch targets, `#1C697B` focus ring, WCAG 2.2 AA).
+**Visual identity (design system v2):** see `docs/DESIGN_SYSTEM.md` and the live reference at `/design-system`. Palette 5B "Bright Horizons": Petrol `#193F52`, Teal `#087F83`, Citron `#D8E975`, Ice Aqua `#E1EEF0`, Cool White `#F6F8F7`. Fraunces for headlines, Manrope for everything else. The production Spark logo (vector) is live in the header, footer, favicon and share images. Founder photos are the real headshots from nicoleirmo.com and irmomarketing.com.
 
 ---
 
@@ -177,7 +177,7 @@ One career profile powers six stages:
 
 ## 12. Open decisions
 
-- Clean vector/transparent master of the Spark logo, and an approved favicon.
+- Brand-owner review of the traced Spark logo at small sizes before print use.
 - Final domain and short share domain.
 - Hire a contract developer vs build more with Claude Code.
 - Reviewer pay rates (~$25 focused review, ~$50 deep review) and who reviews at launch.

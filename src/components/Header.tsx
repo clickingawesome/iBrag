@@ -16,7 +16,7 @@ type Panel = {
 
 const panels: Panel[] = [
   {
-    label: "Product",
+    label: "Features",
     columns: [
       {
         title: "Know & present",
@@ -92,6 +92,7 @@ const panels: Panel[] = [
           { href: "/blog", label: "Blog", line: "Straight talk from the hiring side" },
           { href: "/resources/prompt-guide", label: "Free prompt guide", line: "20 AI prompts for your search" },
           { href: "/faq", label: "FAQ", line: "Answers to common questions" },
+          { href: "/about", label: "About us", line: "Meet Nicole and Nick" },
         ],
       },
       {
@@ -115,8 +116,8 @@ const panels: Panel[] = [
 ];
 
 const simpleLinks = [
+  { href: "/how-it-works", label: "How it works" },
   { href: "/pricing", label: "Pricing" },
-  { href: "/about", label: "About" },
 ];
 
 export function Header() {
@@ -167,11 +168,11 @@ export function Header() {
 
   return (
     <>
-    <header className="sticky top-0 z-50 border-b border-line/80 bg-snow/90 backdrop-blur supports-[backdrop-filter]:bg-snow/75">
+    <header className="sticky top-0 z-50 border-b border-line/70 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:rounded-md focus:bg-petrol focus:px-3 focus:py-2 focus:text-snow">
         Skip to content
       </a>
-      <div ref={navRef} className="container-page flex h-16 items-center justify-between gap-6" onMouseLeave={leave}>
+      <div ref={navRef} className="container-page flex h-[4.5rem] items-center justify-between gap-6" onMouseLeave={leave}>
         <LogoLink />
 
         <nav aria-label="Main" className="hidden lg:block">
@@ -183,8 +184,8 @@ export function Header() {
                   aria-expanded={open === i}
                   aria-controls={`mega-${i}`}
                   onClick={() => setOpen(open === i ? null : i)}
-                  className={`flex items-center gap-1 rounded-full px-4 py-2 text-[0.95rem] font-medium transition-colors ${
-                    open === i ? "bg-ice text-petrol" : "text-petrol-soft hover:text-petrol"
+                  className={`flex items-center gap-1 rounded-full px-3.5 py-2 text-[0.95rem] font-bold transition-colors ${
+                    open === i ? "bg-ice text-petrol" : "text-petrol hover:text-teal-deep"
                   }`}
                 >
                   {p.label}
@@ -198,7 +199,7 @@ export function Header() {
               <li key={l.href} onMouseEnter={() => setOpen(null)}>
                 <Link
                   href={l.href}
-                  className={`rounded-full px-4 py-2 text-[0.95rem] font-medium ${pathname === l.href ? "text-petrol" : "text-petrol-soft hover:text-petrol"}`}
+                  className={`rounded-full px-3.5 py-2 text-[0.95rem] font-bold ${pathname === l.href ? "text-teal-deep" : "text-petrol hover:text-teal-deep"}`}
                 >
                   {l.label}
                 </Link>
@@ -208,7 +209,7 @@ export function Header() {
         </nav>
 
         <div className="hidden items-center gap-2 lg:flex">
-          <Link href="/login" className="rounded-full px-4 py-2 text-sm font-semibold text-petrol hover:bg-ice">
+          <Link href="/login" className={buttonClass("outline")}>
             Log in
           </Link>
           <Link href="/pricing" className={buttonClass("primary")}>
@@ -240,7 +241,7 @@ export function Header() {
             id={`mega-${i}`}
             hidden={open !== i}
             onMouseEnter={() => enter(i)}
-            className="absolute inset-x-0 top-16 hidden border-b border-line bg-snow shadow-lift lg:block"
+            className="absolute inset-x-0 top-[4.5rem] hidden border-b border-line bg-white shadow-lift lg:block"
           >
             <div className="container-page grid grid-cols-12 gap-8 py-10">
               <div className={`grid gap-8 ${p.card ? "col-span-8" : "col-span-12"}`} style={{ gridTemplateColumns: `repeat(${p.columns.length}, minmax(0, 1fr))` }}>
@@ -252,8 +253,8 @@ export function Header() {
                     <ul className="space-y-1">
                       {col.links.map((l) => (
                         <li key={l.href}>
-                          <Link href={l.href} className="group block rounded-2xl px-3 py-2.5 -mx-3 hover:bg-white">
-                            <span className="flex items-center gap-1.5 font-semibold text-petrol">
+                          <Link href={l.href} className="group block rounded-2xl px-3 py-2.5 -mx-3 hover:bg-ice">
+                            <span className="flex items-center gap-1.5 font-extrabold text-petrol">
                               {l.label}
                               <Arrow className="opacity-0 transition-opacity group-hover:opacity-100" />
                             </span>
@@ -266,7 +267,7 @@ export function Header() {
                 ))}
               </div>
               {p.card ? (
-                <Link href={p.card.href} className="group col-span-4 overflow-hidden rounded-2xl bg-white ring-1 ring-line hover:shadow-soft">
+                <Link href={p.card.href} className="group col-span-4 overflow-hidden rounded-2xl bg-snow ring-1 ring-line hover:shadow-soft">
                   <div className="relative aspect-[16/9]">
                     <Image src={p.card.image} alt={p.card.alt} fill sizes="400px" className="object-cover" />
                   </div>
@@ -285,7 +286,7 @@ export function Header() {
     </header>
 
       {/* Mobile drawer */}
-      <div id="mobile-menu" hidden={!mobile} className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto overscroll-contain bg-snow lg:hidden">
+      <div id="mobile-menu" hidden={!mobile} className="fixed inset-x-0 bottom-0 top-[4.5rem] z-40 overflow-y-auto overscroll-contain bg-snow lg:hidden">
         <nav aria-label="Mobile" className="container-page py-6">
           <ul className="divide-y divide-line">
             {panels.map((p, i) => (

@@ -5,6 +5,7 @@ import { features, stages } from "@/content/features";
 import type { Post } from "@/content/posts";
 import { site } from "@/lib/site";
 import { Arrow, ButtonLink, Check } from "./ui";
+import { SparkRays } from "./Logo";
 
 export function PricingCards({ compact = false }: { compact?: boolean }) {
   return (
@@ -135,25 +136,32 @@ export function StageGrid() {
 
 export function CtaBand({
   title = "You don't have to figure this out alone.",
-  body = "Start with a free 2-minute quiz, or pick the plan that fits where you are right now.",
+  body = "Build a stronger career story with practical tools, real hiring-manager insight, and guidance for whatever comes next.",
 }: {
   title?: string;
   body?: string;
 }) {
   return (
-    <section className="bg-snow py-16 sm:py-24">
+    <section className="bg-snow py-16 sm:py-20">
       <div className="container-page">
-        <div className="relative overflow-hidden rounded-2xl bg-petrol px-6 py-14 text-center text-snow sm:px-12">
-          <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-citron/25 blur-3xl" />
-          <div aria-hidden="true" className="pointer-events-none absolute -bottom-20 -left-10 h-64 w-64 rounded-full bg-teal/30 blur-3xl" />
-          <h2 className="relative mx-auto max-w-2xl text-3xl font-semibold text-balance sm:text-4xl">{title}</h2>
-          <p className="relative mx-auto mt-4 max-w-xl text-snow/80">{body}</p>
+        <div className="relative overflow-hidden rounded-3xl bg-petrol px-6 py-14 text-center text-white sm:px-12 sm:py-16">
+          {/* Horizon: teal hill and citron sun-rise sweep */}
+          <svg aria-hidden="true" viewBox="0 0 1200 320" preserveAspectRatio="none" className="pointer-events-none absolute inset-0 h-full w-full">
+            <path d="M0 320V214c120-70 250-78 372-34 60 22 96 60 128 140z" fill="var(--color-teal)" opacity=".55" />
+            <path d="M1200 320V150c-150 20-262 84-330 170z" fill="var(--color-teal)" opacity=".7" />
+            <path d="M1200 320V232c-96 12-170 44-222 88z" fill="var(--color-citron)" />
+          </svg>
+          <h2 className="relative mx-auto inline-block max-w-3xl text-3xl font-semibold text-balance sm:text-[2.75rem] sm:leading-[1.1]">
+            {title}
+            <SparkRays className="pointer-events-none absolute -right-9 -top-6 hidden h-9 w-10 text-citron sm:block" />
+          </h2>
+          <p className="relative mx-auto mt-4 max-w-2xl text-lg text-white/85">{body}</p>
           <div className="relative mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-            <ButtonLink href="/quizzes/interview-ready" variant="light" size="lg">
-              Take the free quiz
+            <ButtonLink href="/pricing" size="lg">
+              Build your Brag Sheet <Arrow />
             </ButtonLink>
-            <ButtonLink href="/pricing" size="lg" variant="coral">
-              See plans from $99
+            <ButtonLink href="/quizzes/interview-ready" variant="light" size="lg">
+              Take the free quiz <Arrow />
             </ButtonLink>
           </div>
         </div>
@@ -167,9 +175,7 @@ export function AuthorBox({ who }: { who: "nicole" | "nick" }) {
   const id = who === "nicole" ? "nicole-irmo" : "nick-irmo";
   return (
     <aside className="flex gap-4 rounded-2xl bg-white p-6 ring-1 ring-line">
-      <span aria-hidden="true" className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-ice font-display text-lg font-semibold text-petrol">
-        {f.initials}
-      </span>
+      <Image src={f.photo} alt={`Portrait of ${f.name}`} width={72} height={72} className="h-16 w-16 shrink-0 rounded-2xl object-cover ring-1 ring-line" />
       <div>
         <p className="font-semibold">
           <Link href={`/about#${id}`} className="hover:underline">

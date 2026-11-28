@@ -64,7 +64,7 @@ export default function Pricing() {
         </div>
       </Section>
 
-      <Section tone="white">
+      <Section tone="white" id="membership">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <SectionHeading

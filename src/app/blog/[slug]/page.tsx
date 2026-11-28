@@ -140,7 +140,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
                 <p className="font-display text-2xl font-semibold">Want the hiring manager&apos;s view on your resume?</p>
                 <p className="mt-1 text-snow/75">Score it against a real job description with Rubric Match.</p>
               </div>
-              <ButtonLink href="/pricing" variant="light">
+              <ButtonLink href="/pricing">
                 See plans
               </ButtonLink>
             </div>

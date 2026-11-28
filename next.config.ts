@@ -26,7 +26,7 @@ const nextConfig: NextConfig = {
       { source: "/:path*", headers: securityHeaders },
       {
         // Keep private app areas out of search results.
-        source: "/(dashboard|auth|login)(.*)",
+        source: "/(dashboard|auth|login|design-system)(.*)",
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
       },
     ];

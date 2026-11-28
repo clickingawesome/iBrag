@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { absoluteUrl, site } from "@/lib/site";
 
-const privatePaths = ["/dashboard", "/auth/", "/api/", "/login", "/brand-options"];
+const privatePaths = ["/dashboard", "/auth/", "/api/", "/login", "/design-system"];
 
 // Search engines and AI answer engines are explicitly welcome on public pages.
 const welcomeBots = [

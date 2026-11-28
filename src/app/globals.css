@@ -1,28 +1,43 @@
 @import "tailwindcss";
 
 @theme {
-  /* Palette 5B "Bright Horizons" */
-  --color-snow: #f6f8f7;
-  --color-ice: #e1eef0;
-  --color-ice-deep: #c9dadd;
+  /* iBrag design system v2 — palette 5B "Bright Horizons" (locked core five) */
   --color-petrol: #193f52;
-  --color-petrol-soft: #2c5366;
-  --color-muted: #4c6571;
   --color-teal: #087f83;
-  --color-teal-deep: #06676a;
   --color-citron: #d8e975;
+  --color-ice: #e1eef0;
+  --color-snow: #f6f8f7;
+
+  /* Supporting tones (design tokens v1) */
+  --color-ink: #102f3d;
+  --color-petrol-soft: #2c5366;
+  --color-muted: #506a76;
+  --color-teal-deep: #07666a;
+  --color-teal-tint: #d6f0f0;
   --color-citron-deep: #c6db56;
-  --color-citron-soft: #f1f7cf;
-  --color-spark: #b6d328;
-  --color-line: #d3e1e3;
-  --color-focus: #1c697b;
+  --color-citron-soft: #f2f7cb;
+  --color-spark: #c6db56;
+  --color-ice-deep: #b5d8dc;
+  --color-line: #cadde0;
+  --color-focus: #193f52;
+
+  /* Feedback */
+  --color-success: #24694f;
+  --color-success-soft: #e3f3ea;
+  --color-warning: #875600;
+  --color-warning-soft: #fff2cc;
+  --color-danger: #ad3040;
+  --color-danger-soft: #fce8eb;
+  --color-info: #165c8a;
+  --color-info-soft: #e5f1fa;
 
   /* Typography T11 */
-  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-serif: "Fraunces Variable", ui-serif, Georgia, serif;
+  --font-sans: "Manrope Variable", "Manrope", Arial, sans-serif;
+  --font-serif: "Fraunces Variable", "Fraunces", Georgia, serif;
 
-  --shadow-soft: 0 1px 2px rgb(25 63 82 / 0.04), 0 5px 24px rgb(25 63 82 / 0.07);
-  --shadow-lift: 0 2px 4px rgb(25 63 82 / 0.05), 0 24px 48px -16px rgb(25 63 82 / 0.22);
+  /* Elevation */
+  --shadow-soft: 0 4px 16px rgb(25 63 82 / 0.08);
+  --shadow-lift: 0 12px 32px rgb(25 63 82 / 0.14);
 }
 
 @layer base {
@@ -35,7 +50,7 @@
     color: var(--color-petrol);
     font-family: var(--font-sans);
     font-size: 16px;
-    line-height: 1.6;
+    line-height: 1.65;
   }
   h1,
   h2,
@@ -59,7 +74,7 @@
 @layer components {
   .container-page {
     width: 100%;
-    max-width: 1180px;
+    max-width: 1200px;
     margin-inline: auto;
     padding-inline: 1rem;
   }
@@ -74,6 +89,20 @@
     letter-spacing: 0.13em;
     text-transform: uppercase;
     color: var(--color-teal-deep);
+  }
+  /* Citron marker behind a key phrase. Petrol on citron is 8.4:1. */
+  .highlight {
+    background: var(--color-citron);
+    border-radius: 0.6em 0.9em 0.7em 0.8em;
+    padding: 0.02em 0.28em 0.08em;
+    margin-inline: -0.08em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .card {
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 0 0 1px var(--color-line), var(--shadow-soft);
   }
   .prose-ibrag {
     font-size: 1.075rem;

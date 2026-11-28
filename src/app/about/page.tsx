@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata = pageMeta({
   title: "About iBrag: built by Nicole and Nick Irmo",
   description:
-    "iBrag was built by Nicole Irmo, a VP of Marketing and hiring manager, and Nick Irmo, a digital marketing strategist, to give job seekers the playbook nobody hands them.",
+    "iBrag was built by Nicole Irmo, a marketing executive and hiring manager, and Nick Irmo, a business owner and digital marketing expert, to give job seekers the playbook nobody hands them.",
   path: "/about",
 });
 
@@ -51,9 +51,7 @@ export default function About() {
           ].map(({ key, f }) => (
             <article key={key} id={key} className="scroll-mt-24 rounded-2xl bg-snow p-8 ring-1 ring-line">
               <div className="flex items-center gap-4">
-                <span aria-hidden="true" className="grid h-16 w-16 place-items-center rounded-full bg-ice font-display text-xl font-semibold">
-                  {f.initials}
-                </span>
+                <Image src={f.photo} alt={`Portrait of ${f.name}`} width={96} height={96} className="h-20 w-20 shrink-0 rounded-2xl object-cover ring-1 ring-line" />
                 <div>
                   <h2 className="text-2xl font-semibold">{f.name}</h2>
                   <p className="text-sm font-medium text-teal-deep">{f.role}</p>

@@ -29,7 +29,7 @@ Everything works without Supabase configured: marketing pages, blog, quizzes and
 | SEO / AEO | `sitemap.xml`, `robots.txt` (AI crawlers allowed), `llms.txt`, `llms-full.txt`, JSON-LD (Organization, WebSite, Person, BlogPosting, FAQPage, Product/Offer, HowTo, BreadcrumbList), canonical URLs, Open Graph + Twitter cards |
 | Analytics and verification | GA4, Google Search Console and Bing via env vars (see `.env.example`) |
 | Database | `supabase/migrations/0001_init.sql` |
-| Logo concepts | `/brand-options` (noindex) and `brand/` |
+| Design system | `/design-system` (noindex), `docs/DESIGN_SYSTEM.md`, logo files in `public/brand/` |
 
 ## Go-live checklist
 
@@ -54,7 +54,7 @@ Set in Netlify > Project configuration > Environment variables:
 4. Check `https://YOUR-DOMAIN/robots.txt`, `/sitemap.xml` and `/llms.txt` load, and run a page through Google's Rich Results Test.
 
 ### 5. Before launch
-- Replace the placeholder Spark lockup (`src/components/Logo.tsx`, `src/app/icon.svg`, `src/lib/og.tsx`) with the vector logo master.
+- The Spark logo is the production vector (`src/components/logo-paths.ts`). Design rules live in `docs/DESIGN_SYSTEM.md` and at `/design-system`.
 - Have an attorney review `/privacy` and `/terms` (marked as drafts).
 - Nicole and Nick review articles published under their names.
 - Connect Stripe checkout (pricing buttons currently lead to sign-in and the founding list).

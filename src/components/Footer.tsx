@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Wordmark } from "./Logo";
+import { Logo } from "./Logo";
 import { site } from "@/lib/site";
 import { NewsletterForm } from "./LeadForm";
 
@@ -53,7 +53,7 @@ export function Footer() {
       <div className="container-page py-16">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Wordmark className="text-3xl" light />
+            <Logo tone="reversed" className="h-14" />
             <p className="mt-4 max-w-sm text-snow/75">
               This is hard. We get it. We&apos;ve been on the other side of the table, and we&apos;re here to help you find the way.
             </p>
@@ -80,7 +80,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-14 flex flex-col gap-3 border-t border-snow/15 pt-6 text-sm text-snow/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 iBrag. Built by Nicole and Nick Irmo.</p>
+          <p>© 2026 iBrag. You earned it. Say it well. Built by Nicole and Nick Irmo.</p>
           <div className="flex gap-5">
             <a href={site.linkedin} rel="noopener" target="_blank" className="hover:text-snow">
               LinkedIn

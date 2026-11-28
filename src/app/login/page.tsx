@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { GoogleSignIn } from "@/components/GoogleSignIn";
-import { Wordmark } from "@/components/Logo";
+import { Logo } from "@/components/Logo";
 import { pageMeta } from "@/lib/metadata";
 import { supabaseConfigured } from "@/lib/supabase/env";
 
@@ -17,7 +17,7 @@ export default function Login() {
     <section className="bg-snow py-16 sm:py-24">
       <div className="container-page max-w-md">
         <div className="rounded-2xl bg-white p-8 shadow-soft ring-1 ring-line sm:p-10">
-          <Wordmark className="text-3xl" />
+          <Logo className="h-14" />
           <h1 className="mt-6 text-3xl font-semibold">Welcome. Let&apos;s get you ready.</h1>
           <p className="mt-2 text-muted">Sign in or create your account in one step. No password to remember.</p>
           <div className="mt-8">

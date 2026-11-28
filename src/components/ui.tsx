@@ -1,21 +1,22 @@
 import Link from "next/link";
 import type { ComponentProps, ReactNode } from "react";
 
-type Variant = "primary" | "secondary" | "outline" | "ghost" | "light" | "coral";
+type Variant = "primary" | "secondary" | "outline" | "teal" | "ghost" | "light" | "coral";
 
-/** Component library v1: citron primary, teal secondary, petrol outline, teal text action. */
+/** Design system v2: citron primary, petrol outline, teal solid, teal text action. All pills. */
 const variants: Record<Variant, string> = {
   primary: "bg-citron text-petrol hover:bg-citron-deep",
   coral: "bg-citron text-petrol hover:bg-citron-deep",
   secondary: "bg-white text-petrol ring-[1.5px] ring-inset ring-petrol hover:bg-ice",
   outline: "bg-white text-petrol ring-[1.5px] ring-inset ring-petrol hover:bg-ice",
-  ghost: "text-teal hover:bg-ice",
-  light: "bg-white text-petrol hover:bg-ice",
+  teal: "bg-teal text-white hover:bg-teal-deep",
+  ghost: "text-teal-deep hover:bg-ice",
+  light: "bg-transparent text-white ring-[1.5px] ring-inset ring-white/80 hover:bg-white/10",
 };
 
 export function buttonClass(variant: Variant = "primary", size: "md" | "lg" = "md") {
   const sizes = size === "lg" ? "min-h-[52px] px-6 text-base" : "min-h-11 px-5 text-sm";
-  return `inline-flex items-center justify-center gap-2 rounded-lg font-extrabold transition-[background-color,transform] active:translate-y-px ${sizes} ${variants[variant]}`;
+  return `inline-flex items-center justify-center gap-2 rounded-full font-extrabold transition-[background-color,transform] active:translate-y-px ${sizes} ${variants[variant]}`;
 }
 
 export function ButtonLink({

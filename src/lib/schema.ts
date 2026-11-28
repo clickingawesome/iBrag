@@ -35,6 +35,8 @@ export function personSchema(key: "nicole" | "nick") {
     "@id": absoluteUrl(`/about#${id}`),
     name: f.name,
     jobTitle: f.short,
+    image: absoluteUrl(f.photo),
+    sameAs: [f.site],
     description: f.bio,
     worksFor: { "@id": absoluteUrl("/#organization") },
     url: absoluteUrl(`/about#${id}`),
